@@ -5,7 +5,7 @@ import { motion, useInView } from "framer-motion";
 
 export default function StatsSection() {
   return (
-    <section className="w-full bg-white py-8">
+    <section className="w-full bg-white py-10">
       <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
         
         <StatItem number={35} label="Años de experiencia" />
@@ -48,7 +48,7 @@ function StatItem({ number, label }: { number: number; label: string }) {
         initial={{ opacity: 0, y: 20 }}
         animate={isInView ? { opacity: 1, y: 0 } : {}}
         transition={{ duration: 0.6 }}
-        className="text-6xl font-bold text-black"
+        className="text-7xl font-bold text-secondary"
       >
         {count}
       </motion.span>

@@ -1,104 +1,110 @@
-"use client";
+import Link from "next/link";
+import { FcGoogle } from "react-icons/fc"; 
+export default function TestimonialsSection ()  {
+    const cardsData = [
+        {
+            image: 'https://images.unsplash.com/photo-1633332755192-727a05c4013d?q=80&w=200',
+            name: 'Briar Martin',
+            handle: '@neilstellar',
+            comment: "Los mejores dentistas de madrid",
+            date: 'April 20, 2025'
+        },
+        {
+            image: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=200',
+            name: 'Avery Johnson',
+            handle: '@averywrites',
+                comment: "Los mejores dentistas de madrid",
+            date: 'May 10, 2025'
+        },
+        {
+            image: 'https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=200&auto=format&fit=crop&q=60',
+            name: 'Jordan Lee',
+            handle: '@jordantalks',
+                comment: "Los mejores dentistas de madrid",
+            date: 'June 5, 2025'
+        },
+        {
+            image: 'https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=200&auto=format&fit=crop&q=60',
+            name: 'Avery Johnson',
+            handle: '@averywrites',
+                comment: "Los mejores dentistas de madrid",
+            date: 'May 10, 2025'
+        },
+    ];
 
-import { motion, useInView, useScroll, useTransform } from "framer-motion";
-import { useRef } from "react";
-
-export default function TestimonialsSection() {
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-100px" });
-
-  const testimonials = [
-    {
-      name: "María López",
-      text: "Un trato excepcional. Me explicaron todo con claridad y el resultado fue mejor de lo que esperaba.",
-    },
-    {
-      name: "Carlos Fernández",
-      text: "Profesionales de verdad. La clínica es moderna, limpia y el servicio impecable.",
-    },
-    {
-      name: "Ana García",
-      text: "Tenía miedo al dentista, pero aquí me sentí segura desde el primer momento. 100% recomendados.",
-    },
-    {
-      name: "María López",
-      text: "Un trato excepcional. Me explicaron todo con claridad y el resultado fue mejor de lo que esperaba.",
-    },
-    {
-      name: "Carlos Fernández",
-      text: "Profesionales de verdad. La clínica es moderna, limpia y el servicio impecable.",
-    },
-    {
-      name: "Ana García",
-      text: "Tenía miedo al dentista, pero aquí me sentí segura desde el primer momento. 100% recomendados.",
-    },
-  ];
-
-  return (
-    <section className="w-full py-28" ref={ref}>
-      <div className="max-w-6xl mx-auto px-6 text-center">
-        
-        {/* Título */}
-        <motion.h2
-          initial={{ opacity: 0, y: 20 }}
-          animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6 }}
-          className="text-4xl md:text-5xl font-bold text-primary"
-        >
-          Lo que dicen nuestros pacientes
-        </motion.h2>
-
-        <motion.p
-          initial={{ opacity: 0 }}
-          animate={isInView ? { opacity: 1 } : {}}
-          transition={{ delay: 0.2 }}
-          className="mt-4 text-gray-600 text-lg"
-        >
-          Experiencias reales, resultados reales.
-        </motion.p>
-
-        {/* Grid con efecto parallax */}
-        <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-10">
-          {testimonials.map((t, i) => (
-            <ParallaxCard key={i} index={i} isInView={isInView} {...t} />
-          ))}
+    const CreateCard = ({ card }) => (
+        <div className="p-4 rounded-lg mx-4 shadow hover:shadow-lg transition-all duration-200 w-72 shrink-0">
+            <div className="flex gap-2">
+                <img className="size-11 rounded-full" src={card.image} alt="User Image" />
+                <div className="flex flex-col">
+                    <div className="flex items-center gap-1">
+                        <p>{card.name}</p>
+                        <svg className="mt-0.5" width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fillRule="evenodd" clipRule="evenodd" d="M4.555.72a4 4 0 0 1-.297.24c-.179.12-.38.202-.59.244a4 4 0 0 1-.38.041c-.48.039-.721.058-.922.129a1.63 1.63 0 0 0-.992.992c-.071.2-.09.441-.129.922a4 4 0 0 1-.041.38 1.6 1.6 0 0 1-.245.59 3 3 0 0 1-.239.297c-.313.368-.47.551-.56.743-.213.444-.213.96 0 1.404.09.192.247.375.56.743.125.146.187.219.24.297.12.179.202.38.244.59.018.093.026.189.041.38.039.48.058.721.129.922.163.464.528.829.992.992.2.071.441.09.922.129.191.015.287.023.38.041.21.042.411.125.59.245.078.052.151.114.297.239.368.313.551.47.743.56.444.213.96.213 1.404 0 .192-.09.375-.247.743-.56.146-.125.219-.187.297-.24.179-.12.38-.202.59-.244a4 4 0 0 1 .38-.041c.48-.039.721-.058.922-.129.464-.163.829-.528.992-.992.071-.2.09-.441.129-.922a4 4 0 0 1 .041-.38c.042-.21.125-.411.245-.59.052-.078.114-.151.239-.297.313-.368.47-.551.56-.743.213-.444.213-.96 0-1.404-.09-.192-.247-.375-.56-.743a4 4 0 0 1-.24-.297 1.6 1.6 0 0 1-.244-.59 3 3 0 0 1-.041-.38c-.039-.48-.058-.721-.129-.922a1.63 1.63 0 0 0-.992-.992c-.2-.071-.441-.09-.922-.129a4 4 0 0 1-.38-.041 1.6 1.6 0 0 1-.59-.245A3 3 0 0 1 7.445.72C7.077.407 6.894.25 6.702.16a1.63 1.63 0 0 0-1.404 0c-.192.09-.375.247-.743.56m4.07 3.998a.488.488 0 0 0-.691-.69l-2.91 2.91-.958-.957a.488.488 0 0 0-.69.69l1.302 1.302c.19.191.5.191.69 0z" fill="#2196F3" />
+                        </svg>
+                    </div>
+                    <span className="text-sm text-slate-500">{card.handle}</span>
+                </div>
+            </div>
+            <p className="text-sm py-4 text-gray-800">{card.comment}</p>
+            <div className="flex items-center justify-between text-slate-500 text-xs">
+                <div className="flex items-center gap-1">
+                    <span>Desde google maps</span>
+                    <FcGoogle />
+                </div>
+                <p>{card.date}</p>
+            </div>
         </div>
-      </div>
-    </section>
-  );
-}
+    );
 
-/* Tarjeta con efecto parallax */
-function ParallaxCard({ name, text, index, isInView }:{name:string,text:string,index:number,isInView:boolean}) {
-  const cardRef = useRef(null);
-  const { scrollYProgress } = useScroll({
-    target: cardRef,
-    offset: ["start end", "end start"],
-  });
+    return (
+        <>
+            <style>{`
+            @keyframes marqueeScroll {
+                0% { transform: translateX(0%); }
+                100% { transform: translateX(-50%); }
+            }
 
-  // Movimiento vertical suave
-  const y = useTransform(scrollYProgress, [0, 1], [30, -30]);
+            .marquee-inner {
+                animation: marqueeScroll 25s linear infinite;
+            }
 
-  return (
-    <motion.div
-      ref={cardRef}
-      style={{ y }}
-      initial={{ opacity: 0, y: 40 }}
-      animate={isInView ? { opacity: 1, y: 0 } : {}}
-      transition={{ duration: 0.6, delay: index * 0.2 }}
-      className="
-        bg-white/80 backdrop-blur-xl border border-white/60 
-        shadow-lg rounded-2xl p-8 text-left
-      "
-    >
-      <p className="text-gray-700 leading-relaxed">{text}</p>
+            .marquee-reverse {
+                animation-direction: reverse;
+            }
+        `}</style>
+<section className="flex flex-col items-start px-8 pt-20  text-sm max-w-7xl mx-auto">
+        <p className="text-primary text-sm font-medium uppercase">Reseñas</p>
+    <h1
+        className="text-4xl font-bold  text-black  bg-clip-text mt-4">
+       Lo que dicen nuestros clientes
+    </h1>
+    <p className="text-slate-500 text-sm mt-4 max-w-2xl">
+      Descubre lo que nuestros clientes dicen sobre nosotros. Siempre buscamos maneras de mejorar. Si has tenido una experiencia positiva, nos encantaría que dejaras tu reseña.
+    </p>
+            <div className="marquee-row w-full mx-auto max-w-5xl overflow-hidden relative">
+                <div className="absolute left-0 top-0 h-full w-20 z-10 pointer-events-none bg-gradient-to-r from-white to-transparent"></div>
+                <div className="marquee-inner flex transform-gpu min-w-[200%] pt-10 pb-5">
+                    {[...cardsData, ...cardsData].map((card, index) => (
+                        <CreateCard key={index} card={card} />
+                    ))}
+                </div>
+                <div className="absolute right-0 top-0 h-full w-20 md:w-40 z-10 pointer-events-none bg-gradient-to-l from-white to-transparent"></div>
+            </div>
 
-      <div className="mt-6 flex items-center gap-3">
-        <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold">
-          {name.charAt(0)}
-        </div>
-        <span className="font-semibold text-primary">{name}</span>
-      </div>
-    </motion.div>
-  );
+            <div className="marquee-row w-full mx-auto max-w-5xl overflow-hidden relative">
+                <div className="absolute left-0 top-0 h-full w-20 z-10 pointer-events-none bg-gradient-to-r from-white to-transparent"></div>
+                <div className="marquee-inner marquee-reverse flex transform-gpu min-w-[200%] pt-10 pb-5">
+                    {[...cardsData, ...cardsData].map((card, index) => (
+                        <CreateCard key={index} card={card} />
+                    ))}
+                </div>
+                <div className="absolute right-0 top-0 h-full w-20 md:w-40 z-10 pointer-events-none bg-gradient-to-l from-white to-transparent"></div>
+            </div>
+            <div className="flex items-center justify-center w-full">
+                <Link href="" className="bg-primary px-10 py-2 text-white rounded-xl text-sm my-10">Dejar reseña</Link>
+            </div>
+            </section>
+        </>
+    )
 }

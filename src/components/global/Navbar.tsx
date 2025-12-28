@@ -20,7 +20,6 @@ export default function Navbar() {
 
   const mobileItems = [
     { id: "home", label: "Inicio",href: "/", icon: <AiFillHome size={22} /> },
-    
     { id: "servicios", label: "Servicios",href: "/service", icon: <MdMedicalServices size={22} /> },
     { id: "galería", label: "Galería",href: "/gallery", icon: <FaImages  size={22} /> },
     { id: "nosotros", label: "Nosotros",href: "/about", icon: <AiFillInfoCircle size={22} /> },
@@ -31,9 +30,9 @@ export default function Navbar() {
       {/* DESKTOP NAVBAR */}
       <motion.nav
         className="
-          hidden md:flex fixed top-6 left-1/2 -translate-x-1/2
-          w-[80%] max-w-6xl px-8 py-4 rounded-xl z-50
-           bg-white border border-white/40 shadow-lg
+          flex 
+          w-full px-8 py-4  z-50
+           bg-white 
           items-center justify-between 
         "
         initial={{ opacity: 0, y: -20 }}
@@ -42,11 +41,11 @@ export default function Navbar() {
       >
         {/* Logo */}
        <Image
-  src="/logo-placeholder.png"
+  src="/logo.jpg"
   alt="Logo"
-  width={40}
-  height={40}
-  className="rounded-full object-cover"
+  width={60}
+  height={60}
+  className=" object-cover"
 />
 
         {/* NAV CENTRADO CON SLIDE EFFECT */}
@@ -74,9 +73,9 @@ export default function Navbar() {
 
         {/* Botón Agendar */}
         <Link
-          href="/schedule"
+          href="/contact"
           className="
-            px-6 py-3 rounded-xl text-white font-semibold
+            px-10 py-2 rounded-md text-white font-semibold
             bg-primary hover:bg-primary/80 transition shadow-md
           "
         >
@@ -88,20 +87,20 @@ export default function Navbar() {
       <div
         className="
           md:hidden fixed top-0 left-0 w-full z-50
-          bg-white border-b border-gray-200
-          flex justify-between items-center px-4 py-3
+          bg-white 
+          flex justify-between items-center px-10 py-3
         "
       >
         <img
-          src="/logo-placeholder.png"
+          src="/logo.jpg"
           alt="Logo"
-          className="w-10 h-10 rounded-full object-cover"
+          className="w-12 h-12  object-cover"
         />
 
         <Link
-          href="/schedule"
+          href="/contact"
           className="
-            px-5 py-2 rounded-xl text-white font-semibold
+            px-5 py-2 rounded-md text-white font-semibold
             bg-primary hover:bg-primary/80 transition shadow-md
           "
         >
@@ -113,7 +112,7 @@ export default function Navbar() {
       <nav
         className="
           md:hidden fixed bottom-0 left-0 w-full z-50
-          bg-white/80  border-t border-gray-200
+          bg-white  border-t border-gray-200
           flex justify-around py-3
         "
       >
@@ -127,7 +126,7 @@ export default function Navbar() {
             <motion.div
               animate={{
                 scale: active === item.id ? 1.2 : 1,
-                color: active === item.id ? "#004353" : "#fffff",
+              color: active === item.id ? "#004353" : "#bdbdbd",
               }}
             >
               {item.icon}

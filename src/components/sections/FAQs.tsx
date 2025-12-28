@@ -1,5 +1,6 @@
 "use client";
-
+import { AiOutlinePlus } from "react-icons/ai"; 
+import { AiOutlineMinus } from "react-icons/ai"; 
 import { useState } from "react";
 
 const faqs = [
@@ -32,7 +33,7 @@ const faqs = [
     question: "¿Necesito tener textos o fotos preparados?",
     answer:
       "Si ya tienes textos y fotos, perfecto. Si no, puedo ayudarte con redacción, selección de imágenes o incluso branding completo. Todo depende de lo que necesite tu proyecto.",
-  }
+  },
 ];
 
 export default function FAQAccordion() {
@@ -43,45 +44,62 @@ export default function FAQAccordion() {
   };
 
   return (
-    <div className="max-w-7xl mx-auto px-6 mt-10">
-      <h2 className="text-4xl font-bold mb-8 text-center">Preguntas frecuentes</h2>
-      <div className="space-y-1">
-        {faqs.map((faq, index) => {
-          const isOpen = index === activeIndex;
-          return (
-            <div key={index} className="border border-gray-200 rounded-md overflow-hidden">
-              <button
-                className="w-full text-left px-5 py-8 flex justify-between items-center bg-white hover:bg-gray-50 transition"
-                onClick={() => toggle(index)}
-              >
-                <span className="text-gray-900 font-medium">{faq.question}</span>
-                <svg
-                  className={`w-5 h-5 transform transition-transform ${
-                    isOpen ? "rotate-180" : ""
-                  }`}
-                  viewBox="0 0 20 20"
-                  fill="currentColor"
-                >
-                  <path
-                    fillRule="evenodd"
-                    d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06l-4.24 4.25a.75.75 0 01-1.06 0L5.21 8.27a.75.75 0 01.02-1.06z"
-                    clipRule="evenodd"
-                  />
-                </svg>
-              </button>
+    <div className="bg-base-100 py-8 sm:py-16 lg:py-24">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
-              <div
-                className={`grid transition-all duration-300 text-sm text-gray-700 ${
-                  isOpen ? "grid-rows-[1fr] py-3 px-5" : "grid-rows-[0fr] px-5"
-                }`}
-              >
-                <div className="overflow-hidden">
-                  <p>{faq.answer}</p>
+        {/* HEADER */}
+        <div className="mb-12 space-y-4 text-center sm:mb-16 lg:mb-24">
+          <h2 className="text-base-content text-2xl font-semibold  lg:text-4xl">
+           Preguntas frecuentes
+          </h2>
+          <p className="text-slate-500  text-sm">
+            Algunas preguntas que hacen nuestros clientes
+          </p>
+        </div>
+
+        {/* ACCORDION */}
+        <div className="accordion divide-gray-200 w-full divide-y">
+          {faqs.map((faq, index) => {
+            const isOpen = index === activeIndex;
+
+            return (
+              <div key={index} className="accordion-item">
+                <button
+                  onClick={() => toggle(index)}
+                  className="accordion-toggle inline-flex items-center justify-between w-full py-4 text-start"
+                >
+                  <span className=" font-semibold text-md">
+                    {faq.question}
+                  </span>
+
+               
+                  <AiOutlinePlus
+                    className={`icon-[tabler--plus] cursor-pointer text-base-content size-5 transition ${
+                      isOpen ? "hidden" : "block"
+                    }`}
+               />
+                  <AiOutlineMinus 
+                    className={`icon-[tabler--minus] cursor-pointer text-base-content size-5 transition ${
+                      isOpen ? "block" : "hidden"
+                    }`}
+                  />
+                </button>
+
+                {/* CONTENT */}
+                <div
+                  className={`accordion-content overflow-hidden transition-all duration-300 ${
+                    isOpen ? "max-h-40 opacity-100" : "max-h-0 opacity-0"
+                  }`}
+                >
+                  <div className="px-5 pb-4">
+                    <p className="text-slate-500 text-sm">{faq.answer}</p>
+                  </div>
                 </div>
               </div>
-            </div>
-          );
-        })}
+            );
+          })}
+        </div>
+
       </div>
     </div>
   );

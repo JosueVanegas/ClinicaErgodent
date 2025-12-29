@@ -1,10 +1,11 @@
 import { useGLTF } from "@react-three/drei";
 import { useRef } from "react";
 import { useFrame } from "@react-three/fiber";
+import * as THREE from "three";
 
 const CardTooth3D = () => {
   const { scene } = useGLTF("/models/tooth.glb");
-  const ref = useRef();
+  const ref = useRef<THREE.Group>(null);
 
   useFrame(() => {
     if (ref.current) {

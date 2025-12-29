@@ -20,18 +20,22 @@ const gallerySections = [
       {
         src: "https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-9.png",
         alt: "Silhouettes on beach",
+         className: "",
       },
       {
         src: "https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-10.png",
         alt: "Snowy mountain peaks",
+         className: "",
       },
       {
         src: "https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-11.png",
         alt: "Rolling green hills",
+         className: "",
       },
       {
         src: "https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-12.png",
         alt: "Sunset landscape",
+         className: "",
       },
     ],
   },
@@ -41,18 +45,22 @@ const gallerySections = [
       {
         src: "https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-13.png",
         alt: "Silhouettes on beach",
+        className: "",
       },
       {
         src: "https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-14.png",
         alt: "Snowy mountain peaks",
+        className: "",
       },
       {
         src: "https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-15.png",
         alt: "Rolling green hills",
+        className: "",
       },
       {
         src: "https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-16.png",
         alt: "Sunset landscape",
+        className: "",
       },
     ],
   },

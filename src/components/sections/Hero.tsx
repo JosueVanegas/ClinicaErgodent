@@ -7,23 +7,24 @@ import ToothModel from "../animates/Tooth3D";
 export default function Hero() {
   return (
     <section className="relative w-full overflow-hidden  text-sm text-gray-500">
-      <div className="max-w-7xl mx-auto px-10 md:pb-10 pb-0 pt-10 flex md:flex-row flex-col items-center gap-2 md:gap-20">
+      <div className="max-w-7xl mx-auto px-10 md:pb-10 pb-0 pt-12 flex md:flex-row flex-col items-center gap-2 md:gap-20 overflow-hidden">
         
         {/* Texto */}
         <motion.div
-          className="flex-1 max-w-xl "
+          className="flex-1 max-w-3xl"
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
         >
-          <h1 className="text-5xl md:text-8xl font-bold text-gray-900 ">
-            Sonrisas perfectas,<br />
+          <h1 className="text-5xl md:text-7xl  font-bold text-black ">
+            Tu salud empieza por tu boca.<br />
             
           </h1>
-<p className="text-accent text-2xl mt-5">cuidado profesional.</p>
+<p className="text-accent text-2xl mt-5">Clínica dental Ergodent.</p>
           <p className="mt-6 text-sm text-gray-600 leading-relaxed">
-            Tecnología avanzada y atención personalizada para transformar tu salud dental 
-            con resultados naturales, seguros y duraderos.
+            En ERGODENT combinamos experiencia clínica, innovación tecnológica
+y un trato personalizado para ofrecer tratamientos dentales de máxima calidad,
+cuidando cada detalle para que tu sonrisa refleje salud y confianza.
           </p>
 
           <div className="mt-10 flex items-center gap-4">

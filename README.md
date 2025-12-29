@@ -1,12 +1,10 @@
 https://biosdental.es/
 
-
 servicios:
 -No van invisialasing y spark
 -agregar laser dental
 
 direccion con mapa
-
 
 seguros:
 -gira dental https://www.giradental.com/
@@ -43,9 +41,6 @@ Clínica Dental Sol
 Somos una clínica dental ubicada en el corazón de Alcobendas, con más de tres décadas de experiencia y una vocación clara: cuidar sonrisas con cercanía, compromiso y profesionalidad. Ofrecemos todas las especialidades odontológicas, cada una atendida por su especialista, para garantizar el mejor resultado en cada tratamiento. Aquí no solo tratamos dientes, tratamos personas.
 
 Más de 30 años cuidando a las familias de Alcobendas como si fueran parte de la nuestra.
-
-
-
 
 //descuentos
 
@@ -113,10 +108,6 @@ todos los servicios mas especialidad en laser dental
 
 descripcion de laser dental: 
 
-
-
-
-
 //urgencia
 ¿Necesitas atención dental urgente?
 Si te duele, se ha roto una pieza o algo no puede esperar, estamos aquí para ayudarte el mismo día. Llámanos o escríbenos por WhatsApp y te atenderemos cuanto antes.
@@ -133,12 +124,10 @@ Atención en todo momento, también por WhatsApp
 Seguimiento personalizado después de cada visita
 
 
-
-
 //why
 
 Lo que nos hace diferentes se nota cuando entras
-En Clínica Dental Sol no solo cuidamos bocas, también cuidamos personas. Y eso se siente. Nos conocen porque explicamos sin prisas, porque estamos cuando hace falta y porque aquí siempre te vas sabiendo que te han escuchado.
+En Clínica Dental Ergodent no solo cuidamos bocas, también cuidamos personas. Y eso se siente. Nos conocen porque explicamos sin prisas, porque estamos cuando hace falta y porque aquí siempre te vas sabiendo que te han escuchado.
 
 Atención que no corre
 No hacemos tratamientos en serie. Nos tomamos el tiempo que necesitas, aunque eso signifique alargar una visita o darte una explicación más.
@@ -252,3 +241,6 @@ LLAMANOS : +34 638 66 24 85
 Un entorno de profesionalidad y confianza.
 Más de 35 años nos avalan en el cuidado y mantenimiento de la salud bucodental.
 Trabajamos cada día para ofrecer resultados seguros, estéticos y duraderos.
+
+
+Cambiar algunas parte con ergodent.es y con el nombre mio en lo legal

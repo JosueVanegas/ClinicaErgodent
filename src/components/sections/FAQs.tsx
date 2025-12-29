@@ -2,40 +2,7 @@
 import { AiOutlinePlus } from "react-icons/ai"; 
 import { AiOutlineMinus } from "react-icons/ai"; 
 import { useState } from "react";
-
-const faqs = [
-  {
-    question: "¿Cuánto tarda en estar lista mi página web?",
-    answer:
-      "El tiempo depende del tipo de proyecto. Una web básica suele tardar entre 1 y 2 semanas. Una web profesional o con funcionalidades avanzadas puede tardar entre 5 y 7 semanas. Todo depende de la rapidez con la que recibamos el contenido y aprobaciones.",
-  },
-  {
-    question: "¿Trabajas con WordPress o plantillas?",
-    answer:
-      "No. Todas las webs que desarrollo son 100% personalizadas y creadas desde cero. No uso WordPress, Wix ni plantillas. Esto garantiza velocidad, seguridad, diseño único y total flexibilidad.",
-  },
-  {
-    question: "¿Qué incluye el precio de una web?",
-    answer:
-      "Incluye diseño personalizado, desarrollo a medida, adaptación a móviles, optimización de velocidad, SEO técnico básico, integración de formularios y publicación en tu dominio. También incluyo soporte inicial tras la entrega.",
-  },
-  {
-    question: "¿Qué pagos recurrentes existen?",
-    answer:
-      "Toda web necesita hosting, base de datos, correo profesional y dominio. El hosting y los servicios técnicos se pagan mensualmente, y el dominio se renueva una vez al año. Yo gestiono todo para que no tengas que preocuparte por nada.",
-  },
-  {
-    question: "¿Puedo pedir cambios una vez entregada la web?",
-    answer:
-      "Sí. Incluyo rondas de revisión durante el desarrollo. Una vez entregada, puedes solicitar cambios adicionales cuando los necesites, con coste según el tipo de modificación.",
-  },
-  {
-    question: "¿Necesito tener textos o fotos preparados?",
-    answer:
-      "Si ya tienes textos y fotos, perfecto. Si no, puedo ayudarte con redacción, selección de imágenes o incluso branding completo. Todo depende de lo que necesite tu proyecto.",
-  },
-];
-
+import faqs from "@/lib/constants/faqs";
 export default function FAQAccordion() {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
 

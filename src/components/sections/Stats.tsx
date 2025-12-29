@@ -8,7 +8,7 @@ export default function StatsSection() {
     <section className="w-full bg-white py-10">
       <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
         
-        <StatItem number={35} label="Años de experiencia" />
+        <StatItem number={new Date().getFullYear() - 1987} label="Años de experiencia" />
         <StatItem number={600} label="Clientes satisfechos" />
         <StatItem number={1100} label="Tratamientos realizados" />
 
@@ -48,7 +48,7 @@ function StatItem({ number, label }: { number: number; label: string }) {
         initial={{ opacity: 0, y: 20 }}
         animate={isInView ? { opacity: 1, y: 0 } : {}}
         transition={{ duration: 0.6 }}
-        className="text-7xl font-bold text-secondary"
+        className="text-7xl font-bold text-black"
       >
         {count}
       </motion.span>
@@ -57,7 +57,7 @@ function StatItem({ number, label }: { number: number; label: string }) {
         initial={{ opacity: 0 }}
         animate={isInView ? { opacity: 1 } : {}}
         transition={{ delay: 0.3 }}
-        className="mt-2 text-primary text-lg font-medium"
+        className="mt-2 text-slate-500 text-lg font-medium"
       >
         {label}
       </motion.p>

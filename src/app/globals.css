@@ -7,6 +7,7 @@
   --primary: #004353;
   --secondary: #5caf97;
   --accent: #27b9f8;
+  scroll-behavior: smooth;
 }
 
 /* Configuración del tema para Tailwind */

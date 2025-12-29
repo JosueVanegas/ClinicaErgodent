@@ -1,54 +1,61 @@
 "use client";
-import { FaImages } from "react-icons/fa"; 
+
+import { FaImages } from "react-icons/fa";
 import { MdMedicalServices } from "react-icons/md";
 import { AiFillInfoCircle, AiFillHome } from "react-icons/ai";
 import { motion } from "framer-motion";
 import { useState, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
+
 export default function Navbar() {
-  const [active, setActive] = useState("home");
-  const [cursor, setCursor] = useState({ left: 0, width: 0, opacity: 0 });
+  const pathname = usePathname();
 
   const navItems = [
-    { id: "home", label: "Inicio" ,href: "/"},
-    
-    { id: "servicios", label: "Servicios",href: "/service" },
-    { id: "galería", label: "Galería" ,href: "/gallery"},
-    { id: "nosotros", label: "Nosotros",href: "/about" },
+    { id: "home", label: "Inicio", href: "/" },
+    { id: "especialidades", label: "Especialidades", href: "/service" },
+    { id: "galería", label: "Galería", href: "/gallery" },
+    { id: "nosotros", label: "Nosotros", href: "/about" },
   ];
 
   const mobileItems = [
-    { id: "home", label: "Inicio",href: "/", icon: <AiFillHome size={22} /> },
-    { id: "servicios", label: "Servicios",href: "/service", icon: <MdMedicalServices size={22} /> },
-    { id: "galería", label: "Galería",href: "/gallery", icon: <FaImages  size={22} /> },
-    { id: "nosotros", label: "Nosotros",href: "/about", icon: <AiFillInfoCircle size={22} /> },
+    { id: "home", label: "Inicio", href: "/", icon: <AiFillHome size={22} /> },
+    { id: "especialidades", label: "Especialidades", href: "/service", icon: <MdMedicalServices size={22} /> },
+    { id: "galería", label: "Galería", href: "/gallery", icon: <FaImages size={22} /> },
+    { id: "nosotros", label: "Nosotros", href: "/about", icon: <AiFillInfoCircle size={22} /> },
   ];
+
+  // Detectar cuál tab está activo según la URL
+  const current = navItems.find((item) => item.href === pathname)?.id || "home";
+
+  const [cursor, setCursor] = useState({ left: 0, width: 0, opacity: 0 });
 
   return (
     <>
       {/* DESKTOP NAVBAR */}
       <motion.nav
-        className="
-          flex 
-          w-full px-8 py-4  z-50
-           bg-white 
-          items-center justify-between 
-        "
+        className="flex w-full px-8 py-1 z-50 bg-white items-center justify-between"
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.2 }}
       >
         {/* Logo */}
-       <Image
-  src="/logo.jpg"
-  alt="Logo"
-  width={60}
-  height={60}
-  className=" object-cover"
-/>
+        <div className="flex items-center gap-2">
+          <Image
+            src="/favicon.svg"
+            alt="Logo"
+            width={60}
+            height={60}
+            className="object-contain hidden md:block"
+          />
+          <div className="hidden md:block">
+            <span className="text-accent text-4xl font-bold">ergo</span>
+            <span className="text-gray-800 text-4xl font-bold pl-1">dent</span>
+          </div>
+        </div>
 
-        {/* NAV CENTRADO CON SLIDE EFFECT */}
+        {/* NAV CENTRADO */}
         <ul
           className="relative flex items-center gap-1 px-4 py-2 rounded-full bg-white/40 border border-white/50"
           onMouseLeave={() => setCursor((p) => ({ ...p, opacity: 0 }))}
@@ -59,8 +66,7 @@ export default function Navbar() {
               label={item.label}
               href={item.href}
               onHover={setCursor}
-              active={active === item.id}
-              onClick={() => setActive(item.id)}
+              active={current === item.id}
             />
           ))}
 
@@ -71,69 +77,58 @@ export default function Navbar() {
           />
         </ul>
 
-        {/* Botón Agendar */}
+        {/* Botón Contactar */}
         <Link
           href="/contact"
-          className="
-            px-10 py-2 rounded-md text-white font-semibold
-            bg-primary hover:bg-primary/80 transition shadow-md
-          "
+          className="px-10 py-2 rounded-md text-white font-semibold bg-primary hover:bg-primary/80 transition shadow-md hidden md:block"
         >
-          Agendar
+          Contactar
         </Link>
       </motion.nav>
 
       {/* MOBILE TOP BAR */}
-      <div
-        className="
-          md:hidden fixed top-0 left-0 w-full z-50
-          bg-white 
-          flex justify-between items-center px-10 py-3
-        "
-      >
-        <img
-          src="/logo.jpg"
-          alt="Logo"
-          className="w-12 h-12  object-cover"
-        />
+      <div className="md:hidden fixed top-0 left-0 w-full z-50 bg-white flex justify-between items-center px-10 py-2">
+        <div className="flex items-center gap-2">
+          <Image
+            src="/favicon.svg"
+            alt="Logo"
+            width={40}
+            height={40}
+            className="object-contain"
+          />
+          <div>
+            <span className="text-accent text-2xl font-bold">ergo</span>
+            <span className="text-gray-800 text-2xl font-bold pl-1">dent</span>
+          </div>
+        </div>
 
         <Link
           href="/contact"
-          className="
-            px-5 py-2 rounded-md text-white font-semibold
-            bg-primary hover:bg-primary/80 transition shadow-md
-          "
+          className="px-5 py-2 rounded-md text-white font-semibold bg-primary hover:bg-primary/80 transition shadow-md"
         >
-          Agendar
+          Contactar
         </Link>
       </div>
 
       {/* MOBILE BOTTOM NAV */}
-      <nav
-        className="
-          md:hidden fixed bottom-0 left-0 w-full z-50
-          bg-white  border-t border-gray-200
-          flex justify-around py-3
-        "
-      >
+      <nav className="md:hidden fixed bottom-0 left-0 w-full z-50 bg-white border-t border-gray-200 flex justify-around py-3">
         {mobileItems.map((item) => (
-         <Link
-         key={item.id}
-  href={item.href}
-  onClick={() => setActive(item.id)}
-  className="flex flex-col items-center gap-1 text-gray-600"
+          <Link
+            key={item.id}
+            href={item.href}
+            className="flex flex-col items-center gap-1 text-gray-600"
           >
             <motion.div
               animate={{
-                scale: active === item.id ? 1.2 : 1,
-              color: active === item.id ? "#004353" : "#bdbdbd",
+                scale: current === item.id ? 1.2 : 1,
+                color: current === item.id ? "#004353" : "#bdbdbd",
               }}
             >
               {item.icon}
             </motion.div>
             <span
               className={`text-xs ${
-                active === item.id ? "text-primary" : "text-gray-500"
+                current === item.id ? "text-primary" : "text-gray-500"
               }`}
             >
               {item.label}
@@ -151,15 +146,13 @@ function DesktopTab({
   href,
   onHover,
   active,
-  onClick,
 }: {
   label: string;
   href: string;
   onHover: (cursor: any) => void;
   active: boolean;
-  onClick: () => void;
 }) {
-  const ref = useRef(null);
+  const ref = useRef<HTMLLIElement>(null);
 
   return (
     <li
@@ -174,15 +167,13 @@ function DesktopTab({
         });
       }}
       className={`
-        relative z-10 rounded-2xl cursor-pointer px-4 py-1 text-md font-medium
-        transition delay-75 ${active ? "text-white bg-primary " : "text-primary hover:text-white"}
+        relative z-10 rounded-2xl cursor-pointer px-4 py-1 text-md font-medium hidden md:block
+        transition delay-75 ${
+          active ? "text-white bg-primary" : "text-primary hover:text-white"
+        }
       `}
     >
-      <Link
-        href={href}
-        onClick={onClick}
-        className="block w-full h-full"
-      >
+      <Link href={href} className="block w-full h-full">
         {label}
       </Link>
     </li>

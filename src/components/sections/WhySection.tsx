@@ -1,43 +1,60 @@
 "use client"
+import { motion } from "framer-motion";
+import { FaTooth } from "react-icons/fa"; 
+
 export default function WhyChooseUs(){
     return(
-        <div className="bg-base-100 py-8 sm:py-16 lg:py-24">
+        <div className="bg-base-100 py-8 sm:py-16 lg:py-10">
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div className="flex flex-col items-center justify-between gap-6 lg:flex-row lg:gap-20">
        
         <div className="w-full max-w-lg">
           <div className="space-y-4">
             <p className="text-primary text-sm font-medium uppercase">¿ Porque escogernos ?</p>
-            <h2 className="text-base-content text-2xl font-semibold md:text-3xl lg:text-4xl">
+            <h2 className="text-base-content text-5xl font-bold ">
               Los mejores en nuestro campo
             </h2>
             <p className="text-slate-500  text-sm">
-             Contamos con profecionales capacitados y con años de experiencias que benefician el resultado final de todos nuestros procedimientos
+             En Clínica Dental Ergodent no solo cuidamos bocas, también cuidamos personas. Y eso se siente. Nos conocen porque explicamos sin prisas, porque estamos cuando hace falta y porque aquí siempre te vas sabiendo que te han escuchado.
             </p>
           </div>
 
           <div className="mt-11 flex flex-col gap-6">
             <ul className="text-base-content space-y-6 text-lg font-medium">
-              <li className="flex items-center space-x-2">
+              <li className="flex flex-col items-start space-x-2">
                 <span className="icon-[tabler--circle-check] size-6 rtl:rotate-y-180"></span>
-                <span>Precision & Cuidado en procedimientos </span>
+                <span className="flex items-center gap-2"><FaTooth className="text-xs text-primary/80" />Siempre disponibles </span>
+                <p className="text-xs text-slate-500">De lunes a viernes, de 10 a 20h sin interrupción. Y si hay una urgencia, te atendemos en el día. También puedes escribirnos por WhatsApp: respondemos.</p>
               </li>
-              <li className="flex items-center space-x-2">
+        <li className="flex flex-col items-start space-x-2">
                 <span className="icon-[tabler--circle-check] size-6 rtl:rotate-y-180"></span>
-                <span>Atención de calidad & Profecionalismo</span>
+                <span className="flex items-center gap-2"><FaTooth className="text-xs text-primary/80" />Un ambiente que da confianza </span>
+                <p className="text-xs text-slate-500">Desde la entrada hasta el sillón, aquí se respira calma. Te recibimos con cercanía, sin protocolos fríos, porque queremos que te sientas en buenas manos.
+</p>
+              </li>
+              <li className="flex flex-col items-start space-x-2">
+                <span className="icon-[tabler--circle-check] size-6 rtl:rotate-y-180"></span>
+                <span className="flex items-center gap-2"><FaTooth className="text-xs text-primary/80" />Atención que no corre </span>
+                <p className="text-xs text-slate-500">No hacemos tratamientos en serie. Nos tomamos el tiempo que necesitas, aunque eso signifique alargar una visita o darte una explicación más.</p>
               </li>
             </ul>
           </div>
         </div>
 
 
-        <div>
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+
+          className="w-full max-w-lg"
+        >
           <img
-            src="https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/social-proof/widget.png"
-            alt="Social Widget"
-            className="w-full"
+            src="/mouth.svg"
+            alt="Porque nosotros"
+            className="w-full "
           />
-        </div>
+        </motion.div>
       </div>
     </div>
   </div>

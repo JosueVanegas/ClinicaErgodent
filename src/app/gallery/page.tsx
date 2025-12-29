@@ -58,7 +58,7 @@ const gallerySections = [
         className: "",
       },
       {
-        src: "https://cdn.flyonui.com/fy-assets/blocks/marketing-ui/gallery/gallery-16.png",
+        src: "https://primary.jwwb.nl/public/n/d/o/temp-kitzifgqxhinhjruwgtk/whatsapp-image-2025-11-04-at-14-50-27-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
         alt: "Sunset landscape",
         className: "",
       },
@@ -68,7 +68,7 @@ const gallerySections = [
     type: "single",
     images: [
       {
-        src: "/logo.png",
+        src: "https://primary.jwwb.nl/public/n/d/o/temp-kitzifgqxhinhjruwgtk/whatsapp-image-2025-11-04-at-14-50-29-1-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
         alt: "Coastal cliffs and ocean view",
         className: "rounded-box aspect-5/4 min-h-121.75 object-cover cursor-pointer",
       },
@@ -80,18 +80,13 @@ const GallleryPage = () => {
   const [selectedImage, setSelectedImage] = useState(null);
 
   return (
-    <div className="bg-base-100 py-8 sm:py-16 lg:py-18">
+    <div className="bg-base-100 mt-10 py-8 sm:py-16 lg:py-18">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
         {/* Header */}
-        <div className="mb-12 space-y-1 text-center sm:mb-16 lg:mb-24">
-          <h2 className="text-base-content text-md">
-            <span className="relative z-1 text-primary px-4 rounded-xl">
-              Hecha un vistazo a nuestra
-            </span>
-          </h2>
+        <div className="flex items-center justify-center flex-col mb-12 space-y-1 text-center sm:mb-16 lg:mb-24">
           <h1 className="text-7xl  font-bold">Galería</h1>
-          <p className="text-gray-500 text-sm mx-auto">
+          <p className="text-gray-500 text-sm max-w-md text-center">
             Hecha un vistazo a momentos en nuestra clínica
           </p>
         </div>

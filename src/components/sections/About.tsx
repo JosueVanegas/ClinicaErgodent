@@ -1,5 +1,6 @@
 "use client"
 import { motion } from "framer-motion";
+import Image from "next/image";
 import { FaTooth } from "react-icons/fa"; 
 
 export default function AboutSection(){
@@ -51,9 +52,11 @@ export default function AboutSection(){
 
           className="w-full max-w-lg"
         >
-          <img
+          <Image
             src="/hand.svg"
             alt="Porque nosotros"
+            width={500}
+            height={500}
             className="w-full "
           />
         </motion.div>

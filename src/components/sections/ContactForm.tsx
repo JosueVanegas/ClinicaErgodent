@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { useForm } from "react-hook-form";
 
 export default function ContactForm() {
-  const phoneNumber = "34614534102"; // ← Cambia por el número de ergodent
+  const phoneNumber = "34638662485"; // ← Cambia por el número de ergodent
 
   const {
     register,

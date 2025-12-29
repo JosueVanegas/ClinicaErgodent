@@ -86,7 +86,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     "name": "Clínica Dental Ergodent",
     "image": "https://ergodent.es/logo.svg",
     "url": "https://ergodent.es",
-    "telephone": "+34 638 66 24 85",
+    "telephone": "34 638 66 24 85",
     "email": "clinicaergodent@gmail.com",
     "address": {
       "@type": "PostalAddress",

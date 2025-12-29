@@ -7,7 +7,7 @@ import AboutSection from "@/components/sections/About";
 import CallToAction from "@/components/sections/CallToAction";
 export default function AboutPage() {
     return (
-        <div className=" h-full">
+        <div className=" h-full mt-10">
         <AboutSection></AboutSection>
         <Stats></Stats>
            <Team></Team>

@@ -16,7 +16,7 @@ export default function Team() {
       ],
     },
     {
-      name: "Dra. María Gómez",
+      name: "DRA. Miriam Garelli",
       title: "Odontóloga Estética y Rehabilitadora",
       image: "/doctors/miriam.png",
       recognitions: [
@@ -27,7 +27,7 @@ export default function Team() {
       ],
     },
     {
-      name: "IÑAKI MENDIGUREN",
+      name: "Iñaki Mendiguren",
       title: "Ortodontista y Ortopeda Maxilar",
             image: "/doctors/inaki.png",
       recognitions: [

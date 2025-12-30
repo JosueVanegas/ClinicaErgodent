@@ -2,6 +2,7 @@
 import { FaTooth } from "react-icons/fa"; 
 import { motion } from "framer-motion";
 import data from "@/lib/constants/services"
+import Promos from "@/components/sections/Promos";
 
 
 export default function ServicesPage() {
@@ -69,6 +70,7 @@ export default function ServicesPage() {
           })}
         </div>
       </div>
+       <Promos/>
     </section>
   );
 }

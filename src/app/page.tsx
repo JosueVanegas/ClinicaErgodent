@@ -8,6 +8,7 @@ import TestimonialsSection from "@/components/sections/Testimonials";
 import { VelocityText } from "@/components/sections/VelocityText";
 import WhyChooseUs from "@/components/sections/WhySection";
 import Team from "@/components/sections/Team";
+import Promos from "@/components/sections/Promos";
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
     <Team/>
     <WhyChooseUs/>
     <ServicesHero></ServicesHero>
+    <Promos/>
     <TestimonialsSection />
     <Brands/>
     <CallToAction />

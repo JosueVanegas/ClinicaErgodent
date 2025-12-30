@@ -8,7 +8,7 @@ export default function PrivacidadPage() {
           Política de privacidad
         </h1>
         <p className="text-sm text-gray-500 mb-10">
-          Última actualización: [dd/mm/aaaa]
+          Última actualización: [02/01/2026]
         </p>
 
         <div className="space-y-8 text-sm text-gray-700 leading-relaxed">
@@ -21,11 +21,11 @@ export default function PrivacidadPage() {
               usuario de que los datos personales que facilite serán tratados por:
             </p>
             <p className="mt-2">
-              <span className="font-semibold">Responsable:</span> [Nombre completo o razón social] <br />
+              <span className="font-semibold">Responsable:</span> Clínica dental Ergodent <br />
               <span className="font-semibold">Nombre comercial:</span> Ergodent <br />
               <span className="font-semibold">Email:</span> info@ergodent.com <br />
               <span className="font-semibold">Teléfono:</span> +34 614 534 102 <br />
-              <span className="font-semibold">Domicilio:</span> [Dirección completa]
+              <span className="font-semibold">Domicilio:</span>  C. Real, 34, Plta. 1 Of. 7, 28400 Collado Villalba, Madrid
             </p>
           </section>
 

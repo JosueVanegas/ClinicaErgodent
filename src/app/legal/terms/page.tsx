@@ -8,7 +8,7 @@ export default function AvisoLegalPage() {
           Aviso legal
         </h1>
         <p className="text-sm text-gray-500 mb-10">
-          Última actualización: [dd/mm/aaaa]
+          Última actualización: [02/01/2026]
         </p>
 
         <div className="space-y-8 text-sm text-gray-700 leading-relaxed">
@@ -23,9 +23,9 @@ export default function AvisoLegalPage() {
               de <span className="font-semibold">Ergodent</span>.
             </p>
             <p className="mt-2">
-              <span className="font-semibold">Titular:</span> [Nombre completo o razón social] <br />
-              <span className="font-semibold">NIF/CIF:</span> [NIF/CIF] <br />
-              <span className="font-semibold">Domicilio:</span> [Dirección completa] <br />
+              <span className="font-semibold">Titular:</span> Clínica dental Ergodent <br />
+              <span className="font-semibold">NIF/CIF:</span> Disponible bajo solicitud por motivos de privacidad<br />
+              <span className="font-semibold">Domicilio:</span>  C. Real, 34, Plta. 1 Of. 7, 28400 Collado Villalba, Madrid <br />
               <span className="font-semibold">Email:</span> info@ergodent.com <br />
               <span className="font-semibold">Teléfono:</span> +34 614 534 102
             </p>
@@ -99,7 +99,7 @@ export default function AvisoLegalPage() {
             <p>
               La relación entre Ergodent y el usuario se regirá por la normativa
               española vigente y cualquier controversia se someterá a los
-              Juzgados y Tribunales de [Ciudad].
+              Juzgados y Tribunales de Madrid.
             </p>
           </section>
         </div>

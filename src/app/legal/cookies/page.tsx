@@ -8,7 +8,7 @@ export default function CookiesPage() {
           Política de cookies
         </h1>
         <p className="text-sm text-gray-500 mb-10">
-          Última actualización: [dd/mm/aaaa]
+          Última actualización: [02/01/2026]
         </p>
 
         <div className="space-y-8 text-sm text-gray-700 leading-relaxed">

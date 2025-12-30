@@ -9,8 +9,8 @@ export default function StatsSection() {
       <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
         
         <StatItem number={new Date().getFullYear() - 1987} label="Años de experiencia" />
-        <StatItem number={600} label="Clientes satisfechos" />
-        <StatItem number={1100} label="Tratamientos realizados" />
+        <StatItem number={300} label="Clientes satisfechos" />
+        <StatItem number={250} label="Tratamientos realizados" />
 
       </div>
     </section>

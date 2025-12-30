@@ -1,47 +1,15 @@
 "use client";
+import Employees from "@/lib/constants/Employees";
 import { useState } from "react";
 import { TbArrowRight, TbArrowLeft } from "react-icons/tb";
 
 export default function Team() {
-  const doctors = [
-    {
-      name: "Dr. Juan Alfonso Mendiguren",
-      title: "Especialista en Periodoncia e Implantología",
-      image: "/doctors/juan.png",
-      recognitions: [
-        "Odontólogo por la Universidad de Buenos Aires, Argentina.",
-        "Máster en Periodoncia en Madrid.",
-        "Máster de Implantología en ESORIB, Universidad de París.",
-        "Postgrado en Cirugía e Implantología en la Universidad de Pittsburgh, EE.UU.",
-      ],
-    },
-    {
-      name: "DRA. Miriam Garelli",
-      title: "Odontóloga Estética y Rehabilitadora",
-      image: "/doctors/miriam.png",
-      recognitions: [
-        "Odontóloga en la Universidad de Buenos Aires, Argentina.",
-        "Ortodoncia en Madrid.",
-        "Máster en Estética Dental en la Universidad de Dallas, Estados Unidos.",
-        "Hoy en Dia se dedica a los sectores de Odontología General, Estética Dental y Ortodoncia."
-      ],
-    },
-    {
-      name: "Iñaki Mendiguren",
-      title: "Ortodontista y Ortopeda Maxilar",
-            image: "/doctors/inaki.png",
-      recognitions: [
-        "Odontología en Egas Moniz, Portugal",
-        "Odontología en la Universidad CEU San Pablo.",
-        "+10 años de experiencia.",
-      ],
-    },
-  ];
+ 
 
   const [index, setIndex] = useState(0);
 
-  const next = () => setIndex((prev) => (prev + 1) % doctors.length);
-  const prev = () => setIndex((prev) => (prev - 1 + doctors.length) % doctors.length);
+  const next = () => setIndex((prev) => (prev + 1) % Employees.length);
+  const prev = () => setIndex((prev) => (prev - 1 + Employees.length) % Employees.length);
 
   return (
     <section className="py-10 ">
@@ -58,10 +26,10 @@ export default function Team() {
       </div>
 
       <div className="relative w-full h-[400px] flex justify-center items-center overflow-hidden">
-        {doctors.map((doc, i) => {
+        {Employees.map((doc, i) => {
           const isActive = i === index;
-          const isPrev = i === (index - 1 + doctors.length) % doctors.length;
-          const isNext = i === (index + 1) % doctors.length;
+          const isPrev = i === (index - 1 + Employees.length) % Employees.length;
+          const isNext = i === (index + 1) % Employees.length;
 
           let position = "translate-x-[200%] opacity-0 scale-75 z-0";
 

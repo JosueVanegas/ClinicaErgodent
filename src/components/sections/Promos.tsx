@@ -11,13 +11,13 @@ export default function Promos() {
   ];
 
   return (
-    <section className="py-24 px-6 md:px-20 bg-white">
+    <section className="py-20 px-8 bg-white">
       <motion.div
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.4 }}
-        className="max-w-4xl mx-auto text-start"
+        className="max-w-6xl mx-auto text-start"
       >
         <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
           ¿Perteneces a alguno de estos colectivos?
@@ -37,7 +37,7 @@ export default function Promos() {
         </ul>
 
         <Link
-          href="/contact?discount=colectivos"
+          href="/contact"
           className="inline-block px-10 py-3 bg-primary text-white rounded-lg font-semibold hover:bg-primary/80 transition shadow-md"
         >
           Solicitar descuento

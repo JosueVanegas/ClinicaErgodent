@@ -2,7 +2,7 @@ const ContactHero = () => {
     return (
         <div>
             {/* INFO + MAPA */}
-<section className="mt-10 max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-start px-10">
+<section className="mt-10 max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-start px-10 mb-20">
   
   {/* INFO DEL NEGOCIO */}
   <div>

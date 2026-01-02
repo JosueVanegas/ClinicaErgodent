@@ -244,3 +244,5 @@ Trabajamos cada día para ofrecer resultados seguros, estéticos y duraderos.
 
 
 Cambiar algunas parte con ergodent.es y con el nombre mio en lo legal
+
+miercoles y viernes hasta las 4

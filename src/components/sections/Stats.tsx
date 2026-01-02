@@ -8,16 +8,17 @@ export default function StatsSection() {
     <section className="w-full bg-white py-10">
       <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
         
-        <StatItem number={new Date().getFullYear() - 1987} label="Años de experiencia" />
-        <StatItem number={300} label="Clientes satisfechos" />
-        <StatItem number={250} label="Tratamientos realizados" />
+        <StatItem prelabel="+ " number={40} label="Años de experiencia" />
+        <StatItem number={100} postlabel="%" label="Clientes satisfechos" />
+        <StatItem number={24} postlabel="/7" label="Atención de urgencias" />
+
 
       </div>
     </section>
   );
 }
 
-function StatItem({ number, label }: { number: number; label: string }) {
+function StatItem({ prelabel, number, postlabel, label }: { prelabel?: string; number: number; postlabel?: string; label: string }) {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true }); // ← solo una vez
   const [count, setCount] = useState(0);
@@ -50,7 +51,7 @@ function StatItem({ number, label }: { number: number; label: string }) {
         transition={{ duration: 0.6 }}
         className="text-7xl font-bold text-black"
       >
-        {count}
+      {prelabel}{count}{postlabel}
       </motion.span>
 
       <motion.p

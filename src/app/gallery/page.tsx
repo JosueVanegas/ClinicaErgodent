@@ -8,7 +8,7 @@ const gallerySections = [
     type: "single",
     images: [
       {
-        src: "https://primary.jwwb.nl/public/n/d/o/temp-kitzifgqxhinhjruwgtk/whatsapp-image-2025-11-04-at-14-50-29-3-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+        src: "/gallery/gallery-001.jpeg",
         alt: "Coastal cliffs and ocean view",
         className: "rounded-box aspect-5/4 min-h-121.75 object-cover cursor-pointer",
       },
@@ -18,22 +18,22 @@ const gallerySections = [
     type: "grid2x2",
     images: [
       {
-        src: "https://primary.jwwb.nl/public/n/d/o/temp-kitzifgqxhinhjruwgtk/whatsapp-image-2025-11-04-at-14-50-27-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+        src: "/gallery/gallery-010.jpeg",
         alt: "Silhouettes on beach",
          className: "",
       },
       {
-        src: "https://primary.jwwb.nl/public/n/d/o/temp-kitzifgqxhinhjruwgtk/whatsapp-image-2025-11-04-at-14-50-29-1-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+        src: "/gallery/gallery-003.jpeg",
         alt: "Snowy mountain peaks",
          className: "",
       },
       {
-        src: "https://primary.jwwb.nl/public/n/d/o/temp-kitzifgqxhinhjruwgtk/whatsapp-image-2025-11-04-at-14-50-27-1-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+        src: "/gallery/gallery-004.jpeg",
         alt: "Rolling green hills",
          className: "",
       },
       {
-        src: "https://primary.jwwb.nl/public/n/d/o/temp-kitzifgqxhinhjruwgtk/whatsapp-image-2025-11-04-at-14-50-27-2-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+        src: "/gallery/gallery-005.jpeg",
         alt: "Sunset landscape",
          className: "",
       },
@@ -43,22 +43,22 @@ const gallerySections = [
     type: "grid2x2",
     images: [
       {
-        src: "https://primary.jwwb.nl/public/n/d/o/temp-kitzifgqxhinhjruwgtk/whatsapp-image-2025-11-04-at-14-50-28-2-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+        src: "/gallery/gallery-006.jpeg",
         alt: "Silhouettes on beach",
         className: "",
       },
       {
-        src: "https://primary.jwwb.nl/public/n/d/o/temp-kitzifgqxhinhjruwgtk/whatsapp-image-2025-11-04-at-14-50-28-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+        src: "/gallery/gallery-007.jpeg",
         alt: "Snowy mountain peaks",
         className: "",
       },
       {
-        src: "https://primary.jwwb.nl/public/n/d/o/temp-kitzifgqxhinhjruwgtk/whatsapp-image-2025-11-04-at-14-50-28-1-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+        src: "/gallery/gallery-008.jpeg",
         alt: "Rolling green hills",
         className: "",
       },
       {
-        src: "https://primary.jwwb.nl/public/n/d/o/temp-kitzifgqxhinhjruwgtk/whatsapp-image-2025-11-04-at-14-50-27-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+        src: "/gallery/gallery-009.jpeg",
         alt: "Sunset landscape",
         className: "",
       },
@@ -68,9 +68,9 @@ const gallerySections = [
     type: "single",
     images: [
       {
-        src: "https://primary.jwwb.nl/public/n/d/o/temp-kitzifgqxhinhjruwgtk/whatsapp-image-2025-11-04-at-14-50-29-1-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
-        alt: "Coastal cliffs and ocean view",
-        className: "rounded-box aspect-5/4 min-h-121.75 object-cover cursor-pointer",
+        src: "/gallery/gallery-002.jpeg",
+        alt: "Sunset landscape",
+        className: "h-[500px] w-full  object-cover cursor-pointer",
       },
     ],
   },

@@ -2,7 +2,7 @@
     {
       name: "Dr. Juan Alfonso Mendiguren",
       title: "Especialista en Periodoncia e Implantología",
-      image: "/doctors/juan.png",
+      image: "/doctors/juan.jpeg",
       recognitions: [
         "Odontólogo por la Universidad de Buenos Aires, Argentina.",
         "Máster en Periodoncia en Madrid.",

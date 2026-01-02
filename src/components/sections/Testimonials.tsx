@@ -103,7 +103,7 @@ export default function TestimonialsSection ()  {
  Siempre buscamos maneras de mejorar. Si has tenido una experiencia positiva, nos encantaría que dejaras tu reseña.
     </p>
        <div className="flex items-start  w-full">
-                <Link href="" className="bg-primary px-10 py-2 text-white rounded-xl text-sm my-10">Dejar reseña</Link>
+                <Link href="https://g.page/r/CbyIROmlreyPEBM/review" className="bg-primary px-10 py-2 text-white rounded-xl text-sm my-10">Dejar reseña</Link>
             </div>
             <div className="marquee-row w-full mx-auto max-w-5xl overflow-hidden relative">
                 <div className="absolute left-0 top-0 h-full w-20 z-10 pointer-events-none bg-gradient-to-r from-white to-transparent"></div>

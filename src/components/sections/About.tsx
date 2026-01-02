@@ -53,11 +53,11 @@ export default function AboutSection(){
           className="w-full max-w-lg"
         >
           <Image
-            src="/hand.svg"
+            src="/gallery/gallery-001.jpeg"
             alt="Porque nosotros"
             width={500}
-            height={500}
-            className="w-full "
+            height={200}
+            className="w-full h-[520px] object-cover rounded-lg"
           />
         </motion.div>
       </div>

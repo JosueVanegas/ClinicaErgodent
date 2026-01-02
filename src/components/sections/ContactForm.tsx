@@ -34,7 +34,7 @@ export default function ContactForm() {
 
   const onSubmit = (data: any) => {
    const text = `
-*** Nueva solicitud desde la web de Ergodent ***
+*** Nueva solicitud desde la web de clinicaergodent.es ***
 
 > Nombre: ${data.name}
 > Email: ${data.email}

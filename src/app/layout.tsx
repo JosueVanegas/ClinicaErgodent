@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ergodent.es"),
+  metadataBase: new URL("https://clinicaergodent.es"),
 
   title: {
     default: "Clínica Dental Ergodent",
@@ -37,14 +37,14 @@ export const metadata: Metadata = {
   ],
 
   alternates: {
-    canonical: "https://ergodent.es",
+    canonical: "https://clinicaergodent.es",
   },
 
   openGraph: {
     title: "Clínica Dental Ergodent",
     description:
       "Tratamientos dentales avanzados en Madrid. Implantes, estética dental, ortodoncia e higiene profesional.",
-    url: "https://ergodent.es",
+    url: "https://clinicaergodent.es",
     siteName: "Ergodent",
     locale: "es_ES",
     type: "website",
@@ -84,8 +84,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     "@context": "https://schema.org",
     "@type": "Dentist",
     "name": "Clínica Dental Ergodent",
-    "image": "https://ergodent.es/logo.svg",
-    "url": "https://ergodent.es",
+    "image": "https://clinicaergodent.es/logo.svg",
+    "url": "https://clinicaergodent.es",
     "telephone": "34 638 66 24 85",
     "email": "clinicaergodent@gmail.com",
     "address": {
@@ -111,7 +111,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       }
     ],
     "priceRange": "$$",
-    "logo": "https://ergodent.es/logo.svg",
+    "logo": "https://clinicaergodent.es/logo.svg",
     "sameAs": [
       "https://www.google.com/maps/place/C.+Real,+34,+Plta.+1+Of.+7,+28400+Collado+Villalba,+Madrid"
     ]

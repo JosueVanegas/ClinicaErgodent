@@ -23,7 +23,7 @@ export default function PrivacidadPage() {
             <p className="mt-2">
               <span className="font-semibold">Responsable:</span> Clínica dental Ergodent <br />
               <span className="font-semibold">Nombre comercial:</span> Ergodent <br />
-              <span className="font-semibold">Email:</span> info@ergodent.com <br />
+              <span className="font-semibold">Email:</span> clinicaergodent.es <br />
               <span className="font-semibold">Teléfono:</span> +34 614 534 102 <br />
               <span className="font-semibold">Domicilio:</span>  C. Real, 34, Plta. 1 Of. 7, 28400 Collado Villalba, Madrid
             </p>
@@ -109,7 +109,7 @@ export default function PrivacidadPage() {
               enviando una solicitud a:
             </p>
             <p className="mt-2">
-              <span className="font-semibold">Email:</span> info@ergodent.com
+              <span className="font-semibold">Email:</span> clinicaergodent.es
             </p>
             <p className="mt-2">
               Asimismo, tiene derecho a presentar una reclamación ante la Agencia

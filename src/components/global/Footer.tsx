@@ -28,7 +28,7 @@ export const footerData = {
     { label: "Política de Cookies", href: "/legal/cookies" },
     { label: "Aviso legal", href: "/legal/terms" },
   ],
-  website: "clinicaergodent.com",
+  website: "clinicaergodent.es",
 };
 
 
@@ -142,7 +142,7 @@ export default function Footer() {
       <div className="text-center pt-5">
         <a
           className="text-[10px]"
-          href="https://github.com/JosueVanegas"
+          href="https://kioko.es"
         >
           hecho con ❤️ <span className="text-accent">@kioko by JosueVanegas</span>
         </a>

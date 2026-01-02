@@ -1,50 +1,51 @@
 import { AiFillStar } from "react-icons/ai"; 
 import Link from "next/link";
 import { FcGoogle } from "react-icons/fc"; 
+
 export default function TestimonialsSection ()  {
     const cardsData = [
         {
             image: 'https://lh3.googleusercontent.com/a/ACg8ocJPTJm0RlcjB52ECFtj9d3PdMjh11q1uygi8URTnbIrzdUUKQ=w36-h36-p-rp-mo-ba4-br100',
             name: 'Aitor',
-
             comment: "lo recomiendo 100% y espero que sigan muchos años más con este negocio familiar que tan bien trato tiene.",
             date: 'Nov 20, 2025'
         },
         {
             image: 'https://lh3.googleusercontent.com/a-/ALV-UjV5iPN9fgYAyEFdCVI6Y1WS10Zvh9dN_CiS6lXFVUHJ8mO0TEFn=w72-h72-p-rp-mo-ba3-br100',
             name: 'Masterix',
-
-                comment: "Buena atencion recibida en una urgencia medica, muy amables y buenos precios!, se preocupan por el paciente lo cual es de agradecer, muy recomendable",
+            comment: "Buena atencion recibida en una urgencia medica, muy amables y buenos precios!, se preocupan por el paciente lo cual es de agradecer, muy recomendable",
             date: 'Jul 10, 2025'
         },
         {
             image: 'https://lh3.googleusercontent.com/a/ACg8ocJw6bUf_gXiYxN91urZ4qBEyWUvvSApv5TzDlVeQVn_lDF5WQ=w36-h36-p-rp-mo-br100',
             name: 'Andrea Martín',
-
-                comment: "Llevo siendo paciente de esta Clinica toda la vida, al igual que mis padres. Tanto Juan, Miriam como Iñaki son muy buenos profesionales, atentos y siempre tienen un trato estupendo con nosotros, tanto personal como profesional. Lo recomendamos al 100%",
+            comment: "Llevo siendo paciente de esta Clinica toda la vida, al igual que mis padres. Tanto Juan, Miriam como Iñaki son muy buenos profesionales, atentos y siempre tienen un trato estupendo con nosotros, tanto personal como profesional. Lo recomendamos al 100%",
             date: 'Dic 2, 2025'
         },
         {
             image: 'https://lh3.googleusercontent.com/a-/ALV-UjV80rS1X-FfxEwGF4BNVmrAPxnYAh8DiTbU9xKOLkXpOUbVoMgb=w36-h36-p-rp-mo-br100',
             name: 'Don douglas',
-
-                comment: "Toda mi familia se atiende aquí. Mi experiencia personal es un tratamiento adecuado con buenos consejos y ninguna intención de cobrar nada que no fuera necesario. Siempre muy amables y muy satisfecho con el trabajo realizado.",
+            comment: "Toda mi familia se atiende aquí. Mi experiencia personal es un tratamiento adecuado con buenos consejos y ninguna intención de cobrar nada que no fuera necesario. Siempre muy amables y muy satisfecho con el trabajo realizado.",
             date: 'May 10, 2025'
         },
-        
         {
             image: 'https://lh3.googleusercontent.com/a-/ALV-UjXp3ISm4ngRpF8AYKE5RG3G-sJEBjF795Ce6jBsCVM1EQVBEP7g=w36-h36-p-rp-mo-ba2-br100',
             name: 'Maria jose Saenz',
-                comment: "Es la clínica dental donde va mi familia desde siempre, muchos años de experiencia, amabilidad y confianza. Los dentistas son un matrimonio encantador. ",
+            comment: "Es la clínica dental donde va mi familia desde siempre, muchos años de experiencia, amabilidad y confianza. Los dentistas son un matrimonio encantador. ",
             date: 'Ene 5, 2024'
         },
         {
             image: 'https://lh3.googleusercontent.com/a-/ALV-UjV39h1o3k4V-gZSSPAeHr2erZxbq4NmHFQX_1vqm8_PCjIAto-Mqg=w36-h36-p-rp-mo-ba4-br100',
             name: 'Patricia O.S',
-                comment: "Muy buen trato, súper profesionales, mi familia y yo llevamos toda la vida con ellos (Miriam y Juan) y la verdad que estamos encantados.No podríamos haber elegido mejor clínica dental. Nuestra experiencia es muy positiva en todos los aspectos, tanto profesional como personal.",
+            comment: "Muy buen trato, súper profesionales, mi familia y yo llevamos toda la vida con ellos (Miriam y Juan) y la verdad que estamos encantados.No podríamos haber elegido mejor clínica dental. Nuestra experiencia es muy positiva en todos los aspectos, tanto profesional como personal.",
             date: 'Oct 19, 2024'
         }
     ];
+
+    // Dividir testimonios en dos filas
+    const mid = Math.ceil(cardsData.length / 2);
+    const firstRow = cardsData.slice(0, mid);
+    const secondRow = cardsData.slice(mid);
 
     const CreateCard = ({ card }) => (
         <div className="p-4 rounded-lg mx-4 shadow hover:shadow-lg transition-all duration-200 w-72 shrink-0">
@@ -58,11 +59,9 @@ export default function TestimonialsSection ()  {
                         </svg>
                     </div>
                     <div className="flex">
-                        {
-                        Array.from({ length: 5 }).map((_, index) => (
+                        {Array.from({ length: 5 }).map((_, index) => (
                             <AiFillStar key={index} className="text-yellow-400 size-4" />
-                        ))
-                    }
+                        ))}
                     </div>
                 </div>
             </div>
@@ -80,52 +79,49 @@ export default function TestimonialsSection ()  {
     return (
         <>
             <style>{`
-            @keyframes marqueeScroll {
-                0% { transform: translateX(0%); }
-                100% { transform: translateX(-50%); }
-            }
-
-            .marquee-inner {
-                animation: marqueeScroll 25s linear infinite;
-            }
-
-            .marquee-reverse {
-                animation-direction: reverse;
-            }
-        `}</style>
-<section className="flex flex-col items-start px-8 pt-20  text-sm max-w-7xl mx-auto">
-        <p className="text-primary text-sm font-medium uppercase">Reseñas</p>
-    <h1
-        className="text-5xl font-bold  text-black  bg-clip-text mt-4">
-       Lo que dicen nuestros clientes
-    </h1>
-    <p className="text-slate-500 text-sm mt-4 max-w-2xl">
- Siempre buscamos maneras de mejorar. Si has tenido una experiencia positiva, nos encantaría que dejaras tu reseña.
-    </p>
-       <div className="flex items-start  w-full">
-                <Link href="https://g.page/r/CbyIROmlreyPEBM/review" className="bg-primary px-10 py-2 text-white rounded-xl text-sm my-10">Dejar reseña</Link>
-            </div>
-            <div className="marquee-row w-full mx-auto max-w-5xl overflow-hidden relative">
-                <div className="absolute left-0 top-0 h-full w-20 z-10 pointer-events-none bg-gradient-to-r from-white to-transparent"></div>
-                <div className="marquee-inner flex transform-gpu min-w-[200%] pt-10 pb-5">
-                    {[...cardsData, ...cardsData].map((card, index) => (
-                        <CreateCard key={index} card={card} />
-                    ))}
+                @keyframes marqueeScroll {
+                    0% { transform: translateX(0%); }
+                    100% { transform: translateX(-50%); }
+                }
+                .marquee-inner {
+                    animation: marqueeScroll 25s linear infinite;
+                }
+                .marquee-reverse {
+                    animation-direction: reverse;
+                }
+            `}</style>
+            <section className="flex flex-col items-start px-8 pt-20 text-sm max-w-7xl mx-auto">
+                <p className="text-primary text-sm font-medium uppercase">Reseñas</p>
+                <h1 className="text-5xl font-bold text-black mt-4">Lo que dicen nuestros clientes</h1>
+                <p className="text-slate-500 text-sm mt-4 max-w-2xl">
+                    Siempre buscamos maneras de mejorar. Si has tenido una experiencia positiva, nos encantaría que dejaras tu reseña.
+                </p>
+                <div className="flex items-start w-full">
+                    <Link href="https://g.page/r/CbyIROmlreyPEBM/review" className="bg-primary px-10 py-2 text-white rounded-xl text-sm my-10">Dejar reseña</Link>
                 </div>
-                <div className="absolute right-0 top-0 h-full w-20 md:w-40 z-10 pointer-events-none bg-gradient-to-l from-white to-transparent"></div>
-            </div>
 
-            <div className="marquee-row w-full mx-auto max-w-5xl overflow-hidden relative">
-                <div className="absolute left-0 top-0 h-full w-20 z-10 pointer-events-none bg-gradient-to-r from-white to-transparent"></div>
-                <div className="marquee-inner marquee-reverse flex transform-gpu min-w-[200%] pt-10 pb-5">
-                    {[...cardsData, ...cardsData].map((card, index) => (
-                        <CreateCard key={index} card={card} />
-                    ))}
+                {/* Primera fila */}
+                <div className="marquee-row w-full mx-auto max-w-5xl overflow-hidden relative">
+                    <div className="absolute left-0 top-0 h-full w-20 z-10 pointer-events-none bg-gradient-to-r from-white to-transparent"></div>
+                    <div className="marquee-inner flex transform-gpu min-w-[200%] pt-10 pb-5">
+                        {[...firstRow, ...firstRow].map((card, index) => (
+                            <CreateCard key={index} card={card} />
+                        ))}
+                    </div>
+                    <div className="absolute right-0 top-0 h-full w-20 md:w-40 z-10 pointer-events-none bg-gradient-to-l from-white to-transparent"></div>
                 </div>
-                <div className="absolute right-0 top-0 h-full w-20 md:w-40 z-10 pointer-events-none bg-gradient-to-l from-white to-transparent"></div>
-            </div>
-         
+
+                {/* Segunda fila */}
+                <div className="marquee-row w-full mx-auto max-w-5xl overflow-hidden relative">
+                    <div className="absolute left-0 top-0 h-full w-20 z-10 pointer-events-none bg-gradient-to-r from-white to-transparent"></div>
+                    <div className="marquee-inner marquee-reverse flex transform-gpu min-w-[200%] pt-10 pb-5">
+                        {[...secondRow, ...secondRow].map((card, index) => (
+                            <CreateCard key={index} card={card} />
+                        ))}
+                    </div>
+                    <div className="absolute right-0 top-0 h-full w-20 md:w-40 z-10 pointer-events-none bg-gradient-to-l from-white to-transparent"></div>
+                </div>
             </section>
         </>
-    )
+    );
 }

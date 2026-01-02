@@ -32,15 +32,15 @@ cuidando cada detalle para que tu sonrisa refleje salud y confianza.
               href="/contact"
               className="px-8 py-4 bg-primary text-white rounded-xl text-md font-semibold shadow-lg hover:bg-primary/80 transition"
             >
-              Reservar cita
+              Contactar
             </Link>
 
             <Link
              
-              href="/services "
+              href="/about"
               className="px-8 py-4 border border-primary text-primary rounded-xl text-md font-semibold hover:bg-blue-50 transition"
             >
-              Servicios
+              Nosotros
             </Link>
           </div>
         </motion.div>

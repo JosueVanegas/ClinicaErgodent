@@ -8,7 +8,7 @@ import CallToAction from "@/components/sections/CallToAction";
 import CertificatesSection from "@/components/sections/CertificatesSection";
 export default function AboutPage() {
     return (
-        <div className=" h-full mt-10">
+        <div className=" h-full py-5 md:py-20">
         <AboutSection></AboutSection>
         <Stats></Stats>
            <Team></Team>

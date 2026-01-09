@@ -5,7 +5,7 @@ import { FaTooth } from "react-icons/fa";
 
 export default function AboutSection(){
     return(
-        <div className="bg-base-100 py-4">
+        <div className="bg-base-100 ">
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div className="flex flex-col items-center justify-between gap-6 lg:flex-row lg:gap-20">
        

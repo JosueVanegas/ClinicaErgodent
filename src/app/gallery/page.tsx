@@ -80,7 +80,7 @@ const GallleryPage = () => {
   const [selectedImage, setSelectedImage] = useState(null);
 
   return (
-    <div className="bg-base-100 mt-10 py-8 sm:py-16 lg:py-18">
+    <div className="bg-base-100  py-5 md:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
         {/* Header */}

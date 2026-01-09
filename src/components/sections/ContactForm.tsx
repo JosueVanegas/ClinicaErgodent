@@ -21,28 +21,29 @@ export default function ContactForm() {
   const [availableTimes, setAvailableTimes] = useState<string[]>([]);
 
   // Horarios por día (1=Lunes, 2=Martes, etc.)
-  const scheduleByDay: Record<number, string[]> = {
-    1: [ // LUNES
-      "10:00", "10:30", "11:00", "11:30", "12:00", "12:30", "13:00",
-      "15:00", "15:30", "16:00", "16:30", "17:00", "17:30", "18:00",
-      "18:30", "19:00", "19:30", "20:00",
-    ],
-    2: [ // MARTES
-      "09:00", "09:30", "10:00", "10:30", "11:00", "11:30", "12:00",
-      "16:00", "16:30", "17:00", "17:30", "18:00",
-    ],
-    3: [ // MIÉRCOLES
-      "10:00", "10:30", "11:00", "11:30", "12:00",
-      "15:00", "15:30", "16:00", "16:30", "17:00", "17:30",
-    ],
-    4: [ // JUEVES
-      "09:00", "09:30", "10:00", "10:30", "11:00", "11:30", "12:00",
-      "16:00", "16:30", "17:00", "17:30", "18:00",
-    ],
-    5: [ // VIERNES
-      "10:00", "10:30", "11:00", "11:30", "12:00", "12:30",
-    ],
-  };
+ const scheduleByDay: Record<number, string[]> = {
+  1: [ // LUNES
+    "10:00", "10:30", "11:00", "11:30", "12:00", "12:30",
+    "16:00", "16:30", "17:00", "17:30", "18:00", "18:30", "19:00", "19:30",
+  ],
+  2: [ // MARTES
+    "10:00", "10:30", "11:00", "11:30", "12:00", "12:30",
+    "16:00", "16:30", "17:00", "17:30", "18:00", "18:30", "19:00", "19:30",
+  ],
+  3: [ // MIÉRCOLES
+    "10:00", "10:30", "11:00", "11:30", "12:00", "12:30",
+    "16:00"
+  ],
+  4: [ // JUEVES
+    "10:00", "10:30", "11:00", "11:30", "12:00", "12:30",
+    "16:00", "16:30", "17:00", "17:30", "18:00", "18:30", "19:00", "19:30",
+  ],
+  5: [ // VIERNES
+    "10:00", "10:30", "11:00", "11:30", "12:00", "12:30",
+    "16:00"
+  ],
+};
+
 
   // Obtener fecha mínima (mañana)
   const getMinDate = () => {
@@ -145,15 +146,15 @@ ${formData.message}
   };
 
   return (
-    <section className="min-h-screen py-16 px-4 sm:px-6 lg:px-8">
+    <section className="min-h-screen py-5 md:py-20 px-4 sm:px-6 lg:px-8">
       <div className="max-w-4xl mx-auto">
         {/* Header */}
         <div className="text-center mb-12">
-          <h1 className="text-4xl font-bold text-gray-900 mb-3">
+          <h1 className="text-5xl font-bold text-gray-900 mb-3">
             Agenda tu consulta
           </h1>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            Selecciona una fecha y hora disponibles. Atendemos de lunes a viernes.
+          <p className="text-sm text-gray-600 max-w-md mx-auto">
+            Selecciona una fecha y hora disponibles.
           </p>
         </div>
 

@@ -7,7 +7,7 @@ export default function QuickContactButtons() {
   const whatsappMessage = "Hola, quiero hacer una consulta rápida";
 
   return (
-    <div className="flex flex-col sm:flex-row gap-4 justify-center mb-20">
+    <div className="flex gap-4 items-center justify-center mb-20">
       {/* WhatsApp */}
       <Link
         href={`https://wa.me/${phone}?text=${encodeURIComponent(

@@ -7,7 +7,7 @@ import ToothModel from "../animates/Tooth3D";
 export default function Hero() {
   return (
     <section className="relative w-full overflow-hidden  text-sm text-gray-500">
-      <div className="max-w-7xl mx-auto px-10 md:pb-10 pb-0 pt-12 flex md:flex-row flex-col items-center gap-2 md:gap-20 overflow-hidden">
+      <div className="max-w-7xl mx-auto px-10 md:pb-4 flex md:flex-row flex-col items-center gap-2 md:gap-20 overflow-hidden">
         
         {/* Texto */}
         <motion.div
@@ -16,7 +16,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
         >
-          <h1 className="text-5xl md:text-7xl  font-bold text-black ">
+          <h1 className="text-6xl md:text-7xl font-bold text-black ">
             Tu salud empieza por tu boca.<br />
             
           </h1>

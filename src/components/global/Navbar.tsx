@@ -35,7 +35,7 @@ export default function Navbar() {
     <>
       {/* DESKTOP NAVBAR */}
       <motion.nav
-        className="flex w-full px-8 py-1 z-50 bg-white items-center justify-between"
+        className="flex w-full px-8 py-4 z-50  bg-white items-center justify-between"
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.2 }}
@@ -87,7 +87,7 @@ export default function Navbar() {
       </motion.nav>
 
       {/* MOBILE TOP BAR */}
-      <div className="md:hidden fixed top-0 left-0 w-full z-50 bg-white flex justify-between items-center px-10 py-2">
+      <div className="md:hidden fixed top-0 left-0 w-full z-50 bg-white flex justify-between items-center px-10 py-4">
         <div className="flex items-center gap-2">
           <Image
             src="/favicon.svg"

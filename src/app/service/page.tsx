@@ -8,13 +8,13 @@ import EmergencyCTA from "@/components/sections/EmergencyCTA";
 
 export default function ServicesPage() {
   return (
-    <section className="py-24 px-6 md:px-20 ">
+    <section className="py-5 md:py-20 px-6 md:px-20 ">
       {/* Header */}
       <div className="text-center mb-20">
         <h3 className="text-sm text-primary font-semibold uppercase tracking-wide">
           Servicios
         </h3>
-        <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mt-1">
+        <h1 className="text-5xl md:text-7xl font-bold text-gray-900 mt-1">
           Tratamientos especializados
         </h1>
         <p className="text-gray-500 mt-3 max-w-xl mx-auto text-sm">

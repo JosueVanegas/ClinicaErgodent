@@ -86,5 +86,16 @@ const ServiceData = [
       "Desinfección de bolsas periodontales",
     ],
   },
+  {
+    name: 'Prótesis dentales',
+    description: 'Reemplazo de dientes perdidos mediante prótesis removibles o fijas para recuperar función y estética.',
+    features: [
+        'Prótesis removibles parciales',
+        'Prótesis removibles completas',
+        'Prótesis fijas sobre dientes',
+        'Prótesis fijas sobre implantes',
+    ]
+}
+
 ];
 export default ServiceData

@@ -48,7 +48,7 @@ const gallerySections = [
         className: "",
       },
       {
-        src: "/gallery/gallery-007.jpeg",
+        src: "/gallery/gallery-009.jpeg",
         alt: "Snowy mountain peaks",
         className: "",
       },
@@ -58,7 +58,7 @@ const gallerySections = [
         className: "",
       },
       {
-        src: "/gallery/gallery-009.jpeg",
+        src: "/gallery/gallery-007.jpeg",
         alt: "Sunset landscape",
         className: "",
       },
@@ -68,7 +68,7 @@ const gallerySections = [
     type: "single",
     images: [
       {
-        src: "/gallery/gallery-002.jpeg",
+        src: "/gallery/gallery-013.jpg",
         alt: "Sunset landscape",
         className: "h-[500px] w-full  object-cover cursor-pointer",
       },

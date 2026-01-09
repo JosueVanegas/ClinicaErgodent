@@ -21,11 +21,11 @@ export default function PrivacidadPage() {
               usuario de que los datos personales que facilite serán tratados por:
             </p>
             <p className="mt-2">
-              <span className="font-semibold">Responsable:</span> Clínica dental Ergodent <br />
-              <span className="font-semibold">Nombre comercial:</span> Ergodent <br />
-              <span className="font-semibold">Email:</span> clinicaergodent.es <br />
+              <span className="font-semibold">Responsable:</span> Clínica Ergodent S.L <br />
+              <span className="font-semibold">Nombre comercial:</span>Clínica Ergodent S.L<br />
+              <span className="font-semibold">Email:</span> clinicaergodent@gmail.com <br />
               <span className="font-semibold">Teléfono:</span> +34 614 534 102 <br />
-              <span className="font-semibold">Domicilio:</span>  C. Real, 34, Plta. 1 Of. 7, 28400 Collado Villalba, Madrid
+              <span className="font-semibold">Domicilio:</span>  C. Real, 34, Plta. 1 de 7, 28400 Collado Villalba, Madrid
             </p>
           </section>
 

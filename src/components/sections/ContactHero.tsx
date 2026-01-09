@@ -13,7 +13,7 @@ const ContactHero = () => {
     <div className="space-y-5 text-gray-700 text-sm">
       <p>
         <span className="font-semibold text-primary">Dirección:</span><br />
-        C. Real, 34, Plta. 1 Of. 7, 28400 Collado Villalba, Madrid
+        C. Real, 34, Plta. 1 de 7, 28400 Collado Villalba, Madrid
       </p>
 
       <p>

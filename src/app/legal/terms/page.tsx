@@ -23,8 +23,8 @@ export default function AvisoLegalPage() {
               de <span className="font-semibold">Ergodent</span>.
             </p>
             <p className="mt-2">
-              <span className="font-semibold">Titular:</span> Clínica dental Ergodent <br />
-              <span className="font-semibold">NIF/CIF:</span> Disponible bajo solicitud por motivos de privacidad<br />
+              <span className="font-semibold">Titular:</span> Clínica Ergodent S.L<br />
+              <span className="font-semibold">NIF/CIF:</span> B87954178<br />
               <span className="font-semibold">Domicilio:</span>  C. Real, 34, Plta. 1 Of. 7, 28400 Collado Villalba, Madrid <br />
               <span className="font-semibold">Email:</span> clinicaergodent@gmail.com <br />
               <span className="font-semibold">Teléfono:</span> +34 614 534 102

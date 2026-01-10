@@ -4,6 +4,7 @@ import Navbar from "@/components/global/Navbar";
 import Footer from "@/components/global/Footer";
 import CookieBanner from "@/components/global/CookieBanner";
   import { Inter } from "next/font/google";
+import SmoothScroll from "@/components/global/Scroll";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -27,6 +28,8 @@ export const metadata: Metadata = {
     "periodoncia",
     "ergodent",
   ],
+  icons:["/logo.png"
+  ],
   alternates: { canonical: "https://clinicaergodent.es" },
   openGraph: {
     title: "Clínica Dental Ergodent",
@@ -36,14 +39,14 @@ export const metadata: Metadata = {
     siteName: "Ergodent",
     locale: "es_ES",
     type: "website",
-    images: [{ url: "/logo.svg", width: 1200, height: 630, alt: "Clínica Dental Ergodent" }],
+    images: [{ url: "/logo.png", width: 1200, height: 630, alt: "Clínica Dental Ergodent" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Clínica Dental Ergodent",
     description:
       "Tratamientos dentales avanzados en Madrid. Implantes, estética dental, ortodoncia e higiene profesional.",
-    images: ["/logo.svg"],
+    images: ["/logo.png"],
   },
   robots: { index: true, follow: true },
 };
@@ -86,6 +89,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="es">
       <body className={`${inter.variable} antialiased`}>
+        <SmoothScroll>
         <Navbar />
         <div className="pt-20">{children}</div>
 
@@ -97,6 +101,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
         <CookieBanner />
         <Footer />
+        </SmoothScroll>
       </body>
     </html>
   );

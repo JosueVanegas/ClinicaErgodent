@@ -36,11 +36,11 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="relative md:pb-0 pb-32 pt-40">
+    <footer className="relative lg:pb-0 pb-32 pt-40">
       <div className="mx-auto w-full max-w-7xl p-4 py-6 lg:py-8">
-        <div className="md:flex md:justify-between">
+        <div className="lg:flex lg:justify-between">
           {/* BRAND */}
-          <div className="mb-6 md:mb-0">
+          <div className="mb-6 lg:mb-0">
             <Link href="/" className="flex items-center">
               <div className="flex items-center gap-2">
                        <Image
@@ -48,9 +48,9 @@ export default function Footer() {
                          alt="Logo"
                          width={60}
                          height={60}
-                         className="object-contain hidden md:block"
+                         className="object-contain hidden lg:block"
                        />
-                       <div className="hidden md:block">
+                       <div className="hidden lg:block">
                          <span className="text-accent text-4xl font-bold">ergo</span>
                          <span className="text-gray-800 text-4xl font-bold pl-1">dent</span>
                        </div>

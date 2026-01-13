@@ -4,7 +4,6 @@ import Navbar from "@/components/global/Navbar";
 import Footer from "@/components/global/Footer";
 import CookieBanner from "@/components/global/CookieBanner";
   import { Inter } from "next/font/google";
-import SmoothScroll from "@/components/global/Scroll";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -56,7 +55,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     "@context": "https://schema.org",
     "@type": "Dentist",
     name: "Clínica Dental Ergodent",
-    image: "https://clinicaergodent.es/logo.svg",
+    image: "https://clinicaergodent.es/logo.png",
     url: "https://clinicaergodent.es",
     telephone: "34 638 66 24 85",
     email: "clinicaergodent@gmail.com",
@@ -77,7 +76,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       },
     ],
     priceRange: "$$",
-    logo: "https://clinicaergodent.es/logo.svg",
+    logo: "https://clinicaergodent.es/logo.png",
     sameAs: [
       "https://www.google.com/maps/place/C.+Real,+34,+Plta.+1+Of.+7,+28400+Collado+Villalba,+Madrid",
     ],
@@ -89,7 +88,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="es">
       <body className={`${inter.variable} antialiased`}>
-        <SmoothScroll>
         <Navbar />
         <div className="pt-20">{children}</div>
 
@@ -101,7 +99,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
         <CookieBanner />
         <Footer />
-        </SmoothScroll>
       </body>
     </html>
   );

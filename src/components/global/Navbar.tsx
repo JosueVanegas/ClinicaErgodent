@@ -1,4 +1,6 @@
 "use client";
+import { BiPhoneCall } from "react-icons/bi"; 
+
 
 import { FaImages } from "react-icons/fa";
 import { MdMedicalServices } from "react-icons/md";
@@ -14,16 +16,18 @@ export default function Navbar() {
 
   const navItems = [
     { id: "home", label: "Inicio", href: "/" },
-    { id: "especialidades", label: "Especialidades", href: "/service" },
+    { id: "Servicios", label: "Servicios", href: "/service" },
     { id: "galería", label: "Galería", href: "/gallery" },
     { id: "nosotros", label: "Nosotros", href: "/about" },
+      { id: "Contacto", label: "Contacto", href: "/contact" },
   ];
 
   const mobileItems = [
     { id: "home", label: "Inicio", href: "/", icon: <AiFillHome size={22} /> },
-    { id: "especialidades", label: "Especialidades", href: "/service", icon: <MdMedicalServices size={22} /> },
+    { id: "Servicios", label: "Servicios", href: "/service", icon: <MdMedicalServices size={22} /> },
     { id: "galería", label: "Galería", href: "/gallery", icon: <FaImages size={22} /> },
     { id: "nosotros", label: "Nosotros", href: "/about", icon: <AiFillInfoCircle size={22} /> },
+    { id: "contacto", label: "Contacto", href: "/contact", icon: <BiPhoneCall size={22} /> },
   ];
 
   // Detectar cuál tab está activo según la URL
@@ -79,10 +83,10 @@ export default function Navbar() {
 
         {/* Botón Contactar */}
         <Link
-          href="/contact"
+          href="/cita"
           className="px-10 py-2 rounded-md text-white font-semibold bg-primary hover:bg-primary/80 transition shadow-md hidden md:block"
         >
-          Contactar
+        Agendar cita
         </Link>
       </motion.nav>
 
@@ -103,15 +107,15 @@ export default function Navbar() {
         </div>
 
         <Link
-          href="/contact"
+          href="/cita"
           className="px-5 py-2 rounded-md text-white font-semibold bg-primary hover:bg-primary/80 transition shadow-md"
         >
-          Contactar
+          Agendar cita
         </Link>
       </div>
 
       {/* MOBILE BOTTOM NAV */}
-      <nav className="md:hidden fixed bottom-0 left-0 w-full z-50 bg-white border-t border-gray-200 flex justify-around py-3">
+      <nav className="lg:hidden fixed bottom-0 left-0 w-full z-50 bg-white border-t border-gray-200 flex justify-around py-3">
         {mobileItems.map((item) => (
           <Link
             key={item.id}
@@ -167,7 +171,7 @@ function DesktopTab({
         });
       }}
       className={`
-        relative z-10 rounded-2xl cursor-pointer px-4 py-1 text-md font-medium hidden md:block
+        relative z-10 rounded-2xl cursor-pointer px-4 py-1 text-md font-medium hidden lg:block
         transition delay-75 ${
           active ? "text-white bg-primary" : "text-primary hover:text-white"
         }

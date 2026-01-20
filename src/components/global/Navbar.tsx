@@ -108,7 +108,7 @@ export default function Navbar() {
 
         <Link
           href="/cita"
-          className="px-5 py-2 rounded-md text-white font-semibold bg-primary hover:bg-primary/80 transition shadow-md"
+          className="px-2 py-2 text-sm rounded-md text-white font-semibold bg-primary hover:bg-primary/80 transition shadow-md"
         >
           Agendar cita
         </Link>

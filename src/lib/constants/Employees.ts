@@ -12,7 +12,7 @@
     },
     {
       name: "DRA. Miriam Garelli",
-      title: "Odontóloga Estética y Rehabilitadora",
+      title: "Especialista en Estética y Ortodoncia",
       image: "/doctors/miriam.png",
       recognitions: [
         "Odontóloga en la Universidad de Buenos Aires, Argentina.",
@@ -23,7 +23,7 @@
     },
     {
       name: "Iñaki Mendiguren",
-      title: "Ortodontista y Ortopeda Maxilar",
+      title: "Especialista en Cirugía y prostodoncia",
             image: "/doctors/inaki.png",
       recognitions: [
         "Odontología en Egas Moniz, Portugal",

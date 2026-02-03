@@ -93,7 +93,7 @@ ${formData.message}
                 name="name"
                 value={formData.name}
                 onChange={handleChange}
-                className="w-full px-4 py-3 border-b-2 border-black focus:ring-2 focus:ring-cyan-500 focus:border-transparent transition"
+                className="w-full px-4 py-3 border-b-2 border-gray-500 focus:ring-2 focus:ring-cyan-500 focus:border-transparent transition"
                 placeholder="Tu nombre"
               />
               {errors.name && <p className="text-red-500 text-sm mt-1">{errors.name}</p>}
@@ -110,7 +110,7 @@ ${formData.message}
                 name="phone"
                 value={formData.phone}
                 onChange={handleChange}
-                className="w-full px-4 py-3 border-b-2 border-black focus:ring-2 focus:ring-cyan-500 focus:border-transparent transition"
+                className="w-full px-4 py-3 border-b-2 border-gray-500 focus:ring-2 focus:ring-cyan-500 focus:border-transparent transition"
                 placeholder="600 000 000"
               />
               {errors.phone && <p className="text-red-500 text-sm mt-1">{errors.phone}</p>}
@@ -127,7 +127,7 @@ ${formData.message}
                 name="email"
                 value={formData.email}
                 onChange={handleChange}
-                className="w-full px-4 py-3 border-b-2 border-black focus:ring-2 focus:ring-cyan-500 focus:border-transparent transition"
+                className="w-full px-4 py-3 border-b-2 border-gray-500 focus:ring-2 focus:ring-cyan-500 focus:border-transparent transition"
                 placeholder="tu@email.com"
               />
               {errors.email && <p className="text-red-500 text-sm mt-1">{errors.email}</p>}
@@ -145,7 +145,7 @@ ${formData.message}
               value={formData.message}
               onChange={handleChange}
               rows={4}
-              className="w-full px-4 py-3 border-b-2 border-black focus:ring-2 focus:ring-cyan-500 focus:border-transparent transition resize-none"
+              className="w-full px-4 py-3 border-b-2 border-gray-500 focus:ring-2 focus:ring-cyan-500 focus:border-transparent transition resize-none"
               placeholder="Escribe tu mensaje..."
             />
             {errors.message && <p className="text-red-500 text-sm mt-1">{errors.message}</p>}

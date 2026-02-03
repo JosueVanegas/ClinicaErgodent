@@ -4,6 +4,7 @@ import Navbar from "@/components/global/Navbar";
 import Footer from "@/components/global/Footer";
 import CookieBanner from "@/components/global/CookieBanner";
   import { Inter } from "next/font/google";
+import WhatsappButton from "@/components/global/WhatsappButton";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -90,13 +91,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className={`${inter.variable} antialiased`}>
         <Navbar />
         <div className="pt-20">{children}</div>
-
-        {/* JSON-LD LocalBusiness */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
         />
-
+        <WhatsappButton></WhatsappButton>
         <CookieBanner />
         <Footer />
       </body>

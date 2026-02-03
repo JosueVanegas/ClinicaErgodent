@@ -92,7 +92,7 @@ export default function TestimonialsSection ()  {
             `}</style>
             <section className="flex flex-col items-start px-8 pt-20 text-sm max-w-7xl mx-auto">
                 <p className="text-primary text-sm font-medium uppercase">Reseñas</p>
-                <h1 className="text-5xl font-bold text-black mt-4">Lo que dicen nuestros clientes</h1>
+                <h1 className="text-5xl font-bold text-black mt-4">Lo que dicen nuestros pacientes</h1>
                 <p className="text-slate-500 text-sm mt-4 max-w-2xl">
                     Siempre buscamos maneras de mejorar. Si has tenido una experiencia positiva, nos encantaría que dejaras tu reseña.
                 </p>

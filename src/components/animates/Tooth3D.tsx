@@ -4,6 +4,7 @@ import { Canvas, useFrame } from "@react-three/fiber";
 import { Suspense, useRef } from "react";
 import { Environment, Html, Preload, useGLTF } from "@react-three/drei";
 import * as THREE from "three";
+import Image from "next/image";
 // Modelo 3D con rotación
 const CardTooth3D = () => {
   const gltf = useGLTF("/models/tooth.glb"); // tu modelo
@@ -45,7 +46,7 @@ const ToothModel = () => {
                   borderRadius: "8px",
                 }}
               >
-                Cargando diente 3D...
+                <Image height={450} width={450} src="/models/loader.png" alt="" />
               </div>
             </Html>
           }

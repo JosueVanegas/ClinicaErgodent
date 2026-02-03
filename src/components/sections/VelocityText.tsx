@@ -7,7 +7,7 @@ export const VelocityText = () => {
   const [slow, setSlow] = useState(false);
 
   const text =
-    "LIMPIEZA DENTAL · BLANQUEAMIENTO · ORTODONCIA · IMPLANTES · ENDODONCIA · CARILLAS · EXTRACCIONES · PRÓTESIS · PERIODONCIA · ESTÉTICA DENTAL · ";
+    "LIMPIEZA DENTAL * BLANQUEAMIENTO * ORTODONCIA * IMPLANTES * ENDODONCIA * CARILLAS * EXTRACCIONES * PRÓTESIS * PERIODONCIA * ESTÉTICA DENTAL * ";
 
   return (
     <motion.div
@@ -18,11 +18,11 @@ export const VelocityText = () => {
       <section className="w-full py-2 overflow-hidden">
         <div className="relative flex items-center">
           <motion.div
-            className="flex whitespace-nowrap text-6xl font-black uppercase text-primary"
+            className="flex whitespace-nowrap text-8xl font-black uppercase text-primary"
             onMouseEnter={() => setSlow(true)}
             onMouseLeave={() => setSlow(false)}
             animate={{
-              x: ["0%", "-5%"], // ← mueve dos bloques completos
+              x: ["0%", "-2%"], // ← mueve dos bloques completos
             }}
             transition={{
               duration: slow ? 25 : 12,

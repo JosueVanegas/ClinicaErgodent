@@ -143,7 +143,7 @@ export default function Footer() {
           className="text-[10px]"
           href="https://kioko.es"
         >
-          hecho con ❤️ <span className="text-accent">@kioko by JosueVanegas</span>
+          hecho con ❤️ <span className="text-accent">@kioko</span>
         </a>
       </div>
     </footer>

@@ -7,9 +7,21 @@ export default function WhyChooseUs(){
         <div className="bg-base-100 py-8 sm:py-16 lg:py-10">
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div className="flex flex-col items-center justify-between gap-6 lg:flex-row lg:gap-20">
-       
+       <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+
+          className="w-full max-w-lg"
+        >
+          <img
+            src="/mouth.svg"
+            alt="Porque nosotros"
+            className="w-full "
+          />
+        </motion.div>
         <div className="w-full max-w-lg">
-          <div className="space-y-4">
+          <div className="space-y-2">
             <p className="text-primary text-sm font-medium uppercase">¿ Porque escogernos ?</p>
             <h2 className="text-base-content text-5xl font-bold ">
               Los mejores en nuestro campo
@@ -19,8 +31,8 @@ export default function WhyChooseUs(){
             </p>
           </div>
 
-          <div className="mt-11 flex flex-col gap-6">
-            <ul className="text-base-content space-y-6 text-lg font-medium">
+          <div className="mt-11 flex flex-col gap-2">
+            <ul className="text-base-content  text-lg font-medium">
               <li className="flex flex-col items-start space-x-2">
                 <span className="icon-[tabler--circle-check] size-6 rtl:rotate-y-180"></span>
                 <span className="flex items-center gap-2"><FaTooth className="text-xs text-primary/80" />Siempre disponibles </span>
@@ -42,19 +54,7 @@ export default function WhyChooseUs(){
         </div>
 
 
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-
-          className="w-full max-w-lg"
-        >
-          <img
-            src="/mouth.svg"
-            alt="Porque nosotros"
-            className="w-full "
-          />
-        </motion.div>
+        
       </div>
     </div>
   </div>

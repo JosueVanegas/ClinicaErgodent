@@ -2,15 +2,18 @@ const ContactHero = () => {
     return (
         <div>
             {/* INFO + MAPA */}
-<section className="mt-10 max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-start px-10 mb-20">
-  
+<section className="mt-10 max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-start px-10 mb-20">
+   {/* MAPA GOOGLE */}
+  <div className="w-full h-90 rounded-2xl overflow-hidden shadow-lg">
+    <iframe src="https://www.google.com/maps/embed?pb=!4v1770160961552!6m8!1m7!1safHAPohIQkG8k8Df-Cy_Xw!2m2!1d40.62982406761155!2d-4.006631179357131!3f133.59248794583812!4f6.361592343647189!5f0.7820865974627469" width="600" height="450" style={{ border: 0 }} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade"></iframe>
+  </div>
   {/* INFO DEL NEGOCIO */}
   <div>
-    <h2 className="text-2xl font-bold text-gray-900 mb-6">
+    <h2 className="text-4xl font-bold text-primary mb-6">
       Información de contacto
     </h2>
 
-    <div className="space-y-5 text-gray-700 text-sm">
+    <div className="space-y-5 text-gray-700 text-xl">
       <p>
         <span className="font-semibold text-primary">Dirección:</span><br />
         C. Real, 34, Plta. 1 of. 7, 28400 Collado Villalba, Madrid
@@ -38,10 +41,7 @@ clinicaergodent@gmail.com
     </div>
   </div>
 
-  {/* MAPA GOOGLE */}
-  <div className="w-full h-80 rounded-xl overflow-hidden shadow-md border border-gray-200">
-    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3615.473128499665!2d-4.0065918!3d40.6297049!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd417414eebd060d%3A0x8fecada5e94488bc!2sCl%C3%ADnica%20Dental%20Ergodent!5e1!3m2!1ses!2ses!4v1767033065986!5m2!1ses!2ses" width="600" height="450" style={{ border: 0 }} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade"></iframe>
-  </div>
+ 
 
 </section>
         </div>

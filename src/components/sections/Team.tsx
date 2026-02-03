@@ -25,7 +25,7 @@ export default function Team() {
         </p>
       </div>
 
-      <div className="relative w-full h-[400px] flex justify-center items-center overflow-hidden">
+      <div className="relative w-full h-100 py-10 flex justify-center items-center overflow-hidden">
         {Employees.map((doc, i) => {
           const isActive = i === index;
           const isPrev = i === (index - 1 + Employees.length) % Employees.length;
@@ -45,11 +45,11 @@ export default function Team() {
                 ${position}
               `}
             >
-              <div className="bg-white rounded-2xl p-6 w-72 h-88 shadow-lg border border-blue-100">
+              <div className="bg-white rounded-2xl p-6 w-72 h-88 shadow-md border border-blue-100">
                 <img
                   src={doc.image}
                   alt={doc.name}
-                  className="w-24 h-24 mx-auto rounded-full object-cover shadow-md mb-3"
+                  className="w-24 h-24 mx-auto rounded-full object-cover shadow-sm mb-3"
                 />
                 <h2 className="text-lg font-semibold text-gray-900 text-center">
                   {doc.name}
@@ -72,7 +72,7 @@ export default function Team() {
         })}
       </div>
 
-      <div className="flex justify-center gap-4 mt-20">
+      <div className="flex justify-center gap-4 my-10">
         <button
           onClick={prev}
           className="p-3 rounded-full bg-gray-200 hover:bg-gray-300 transition cursor-pointer"

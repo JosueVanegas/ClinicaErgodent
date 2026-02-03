@@ -10,6 +10,7 @@ import WhyChooseUs from "@/components/sections/WhySection";
 import Team from "@/components/sections/Team";
 import Promos from "@/components/sections/Promos";
 import EmergencyCTA from "@/components/sections/EmergencyCTA";
+import ContactHero from "@/components/sections/ContactHero";
 
 export default function Home() {
   return (
@@ -17,13 +18,15 @@ export default function Home() {
     <Hero />
     <StatsSection />
     <VelocityText/>
+     <WhyChooseUs/>
     <Team/>
-    <WhyChooseUs/>
+   
     <ServicesHero></ServicesHero>
   <EmergencyCTA></EmergencyCTA>
     <TestimonialsSection />
     <Brands/>
       <Promos/>
+      <ContactHero></ContactHero>
     <CallToAction />
     <FAQAccordion/>
     <script

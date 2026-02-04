@@ -115,7 +115,7 @@ export default function Navbar() {
       </div>
 
       {/* MOBILE BOTTOM NAV */}
-      <nav className="lg:hidden fixed bottom-0 left-0 w-full z-50 bg-white border-t border-gray-200 flex justify-around py-3">
+      <nav className="lg:hidden fixed bottom-0 left-0 w-full z-50 bg-white border-t border-gray-200 flex justify-around py-6">
         {mobileItems.map((item) => (
           <Link
             key={item.id}

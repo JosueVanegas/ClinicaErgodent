@@ -15,12 +15,12 @@ const WhatsAppButton = () => {
   }, []);
 
   return (
-    <div className="fixed bottom-6 right-6 z-50">
+    <div className="fixed md:bottom-6 bottom-28 right-6 z-50">
       <motion.a
         href="https://wa.me/34638662485"
         target="_blank"
         rel="noopener noreferrer"
-        className="relative flex items-center justify-center w-10 h-10 md:w-14 md:h-14 bg-[#25D366] text-white rounded-full shadow-lg"
+        className="relative flex items-center justify-center w-14 h-14 md:w-18 md:h-18 bg-[#25D366] text-white rounded-full shadow-lg"
         onHoverStart={() => setHovered(true)}
         onHoverEnd={() => setHovered(false)}
         initial={{ scale: 1 }}
@@ -60,7 +60,7 @@ const WhatsAppButton = () => {
         <div
           className="flex items-center justify-center"
         >
-          <FaWhatsapp className="md:text-4xl text-2xl" />
+          <FaWhatsapp className="md:text-5xl text-4xl" />
         </div>
       </motion.a>
     </div>

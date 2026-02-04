@@ -88,7 +88,7 @@ export default function Cita() {
           </button>
  <Link
             href="https://wa.me/34638662485?text=Hola,%20quiero%20pedir%20cita%20dental."
-            className=" w-full rounded-xl bg-green-500 border border-primary text-center px-16 py-4 text-primary font-semibold hover:bg-green-500/80 transition"
+            className=" w-full rounded-xl bg-green-500 border border-green-500 text-center px-16 py-4 text-primary font-semibold hover:bg-green-500/80 transition"
           >
             pedir cita por whatsapp
           </Link>

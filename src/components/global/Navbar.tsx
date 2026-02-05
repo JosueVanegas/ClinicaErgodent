@@ -1,7 +1,5 @@
 "use client";
 import { BiPhoneCall } from "react-icons/bi"; 
-
-
 import { FaImages } from "react-icons/fa";
 import { MdMedicalServices } from "react-icons/md";
 import { AiFillInfoCircle, AiFillHome } from "react-icons/ai";
@@ -84,7 +82,7 @@ export default function Navbar() {
         {/* Botón Contactar */}
         <Link
           href="/cita"
-          className="px-10 py-2 rounded-md text-white font-semibold bg-primary hover:bg-primary/80 transition shadow-md hidden md:block"
+          className="px-10 py-2 rounded-full text-white font-semibold bg-primary hover:bg-primary/80 transition shadow-md hidden md:block"
         >
         Agendar cita
         </Link>
@@ -108,7 +106,7 @@ export default function Navbar() {
 
         <Link
           href="/cita"
-          className="px-2 py-2 text-sm rounded-md text-white font-semibold bg-primary hover:bg-primary/80 transition shadow-md"
+          className="px-4 py-2 text-sm rounded-full text-white font-semibold bg-primary hover:bg-primary/80 transition shadow-md"
         >
           Agendar cita
         </Link>

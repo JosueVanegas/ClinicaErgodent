@@ -1,3 +1,4 @@
+
 import { AiFillStar } from "react-icons/ai"; 
 import Link from "next/link";
 import { FcGoogle } from "react-icons/fc"; 
@@ -91,13 +92,14 @@ export default function TestimonialsSection ()  {
                 }
             `}</style>
             <section className="flex flex-col items-start px-8 pt-20 text-sm max-w-7xl mx-auto">
-                <p className="text-primary text-sm font-medium uppercase">Reseñas</p>
-                <h1 className="text-5xl font-bold text-black mt-4">Lo que dicen nuestros pacientes</h1>
+              
+                <p className="flex items-center justify-center gap-4 text-primary text-sm font-medium uppercase">  <FcGoogle className="text-2xl" /> lo que dicen nuestros pacientes</p>
+                <h1 className="flex text-6xl font-bold text-black mt-4">   Reseñas</h1>
                 <p className="text-slate-500 text-sm mt-4 max-w-2xl">
                     Siempre buscamos maneras de mejorar. Si has tenido una experiencia positiva, nos encantaría que dejaras tu reseña.
                 </p>
                 <div className="flex items-start w-full">
-                    <Link href="https://g.page/r/CbyIROmlreyPEBM/review" className="bg-primary px-10 py-2 text-white rounded-xl text-sm my-10">Dejar reseña</Link>
+                    <Link href="https://g.page/r/CbyIROmlreyPEBM/review" className="bg-primary px-10 py-2 text-white rounded-full text-sm my-10">Dejar reseña</Link>
                 </div>
 
                 {/* Primera fila */}

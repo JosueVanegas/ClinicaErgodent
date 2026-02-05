@@ -1,29 +1,50 @@
+"use client";
+
 import Link from "next/link";
+import { motion } from "framer-motion";
 
 export default function CallToAction() {
-    return (
-        <>
-            <style>{`
-                @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+  return (
+    <section className="max-w-7xl mx-auto px-6 my-20">
+      <motion.div
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.4 }}
+        className="relative overflow-hidden rounded-3xl"
+      >
+        {/* Imagen fija */}
+        <div className="absolute inset-0">
+          <img
+            src="/gallery/gallery-008.jpeg" 
+            alt="Contacto clínica"
             
-                * {
-                    font-family: 'Poppins', sans-serif;
-                }
-            `}</style>
-            
-            <div className="max-w-7xl my-10 px-8 py-16 md:w-full mx-2 md:mx-auto flex flex-col items-center justify-center text-center bg-linear-to-r from-[#003d3f] to-[#000e1f] rounded-2xl p-10 text-white">
+            className="object-cover w-full h-full"
+         
+          />
+        </div>
 
-                   
-                
-                <h1 className="text-4xl md:text-5xl md:leading-[60px] font-medium max-w-2xl mt-5">
-                  Contáctanos
-                  
-                </h1>
-                <p className="text-white text-sm mt-2 max-w-sm">Estamos aquí para ayudarte a lograr la sonrisa que siempre has deseado.</p>
-                <Link href="/contact" className="px-12 py-2.5 mt-6 rounded-full text-sm   active:scale-95 transition-all bg-white  text-primary">
-                    Contactar
-                </Link>
-            </div>
-        </>
-    );
-};
+        {/* Overlay */}
+        <div className="absolute inset-0 bg-linear-to-r from-black/70 via-black/50 to-black/30" />
+
+        {/* Contenido */}
+        <div className="relative z-10 flex flex-col items-center justify-center text-center px-8 py-20 text-white">
+          <h2 className="text-3xl md:text-5xl font-semibold leading-tight max-w-2xl">
+            Contáctanos y da el primer paso hacia tu mejor sonrisa
+          </h2>
+
+          <p className="mt-4 text-sm md:text-base text-white/80 max-w-md">
+            Nuestro equipo está listo para asesorarte y resolver todas tus dudas.
+          </p>
+
+          <Link
+            href="/contact"
+            className="mt-8 inline-flex items-center justify-center px-12 py-3 rounded-full bg-white text-primary font-medium text-sm hover:scale-105 active:scale-95 transition-all shadow-lg"
+          >
+            Contactar ahora
+          </Link>
+        </div>
+      </motion.div>
+    </section>
+  );
+}

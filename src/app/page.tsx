@@ -11,25 +11,23 @@ import Team from "@/components/sections/Team";
 import Promos from "@/components/sections/Promos";
 import EmergencyCTA from "@/components/sections/EmergencyCTA";
 import ContactHero from "@/components/sections/ContactHero";
-
 export default function Home() {
   return (
-    <main className="min-h-screen ">
-    <Hero />
-    <StatsSection />
-    <VelocityText/>
-     <WhyChooseUs/>
-    <Team/>
-   
-    <ServicesHero></ServicesHero>
-  <EmergencyCTA></EmergencyCTA>
-    <TestimonialsSection />
-    <Brands/>
-      <Promos/>
-      <ContactHero></ContactHero>
-    <CallToAction />
-    <FAQAccordion/>
-    <script
+    <main className="min-h-screen">
+      <Hero />
+      <VelocityText />
+      <StatsSection />
+      <WhyChooseUs />
+      <ServicesHero />
+      <Promos />
+      <Team />
+      <TestimonialsSection />
+      <Brands />
+      <EmergencyCTA />
+      <FAQAccordion />
+      <ContactHero />
+      <CallToAction />
+       <script
   type="application/ld+json"
   dangerouslySetInnerHTML={{
     __html: JSON.stringify({

@@ -2,9 +2,9 @@ const ContactHero = () => {
     return (
         <div>
             {/* INFO + MAPA */}
-<section className="mt-10 max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-start px-10 mb-20">
+<section className="mt-10 max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-start px-10 ">
    {/* MAPA GOOGLE */}
-  <div className="w-full h-90 rounded-2xl overflow-hidden shadow-lg">
+  <div className="w-full h-[500px] rounded-xl overflow-hidden">
     <iframe src="https://www.google.com/maps/embed?pb=!4v1770160961552!6m8!1m7!1safHAPohIQkG8k8Df-Cy_Xw!2m2!1d40.62982406761155!2d-4.006631179357131!3f133.59248794583812!4f6.361592343647189!5f0.7820865974627469" width="600" height="450" style={{ border: 0 }} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade"></iframe>
   </div>
   {/* INFO DEL NEGOCIO */}
@@ -13,7 +13,7 @@ const ContactHero = () => {
       Información de contacto
     </h2>
 
-    <div className="space-y-5 text-gray-700 text-xl">
+    <div className="space-y-3 text-gray-700 text-xl">
       <p>
         <span className="font-semibold text-primary">Dirección:</span><br />
         C. Real, 34, Plta. 1 of. 7, 28400 Collado Villalba, Madrid
@@ -34,10 +34,17 @@ clinicaergodent@gmail.com
         </a>
       </p>
 
-      <p>
-        <span className="font-semibold text-primary">Horario:</span><br />
-        Lunes a Viernes — 10:00 a 20:00  
-      </p>
+      <div>
+  <p className="font-semibold text-primary mb-2">Horario:</p>
+  <div className="space-y-1 text-sm">
+    <p>Lunes — 10:00 a 13:00 • 15:00 a 20:00</p>
+    <p>Martes — 10:00 a 13:00 • 15:00 a 20:00</p>
+    <p>Miércoles — 10:00 a 18:00</p>
+    <p>Jueves — 10:00 a 13:00 • 15:00 a 20:00</p>
+    <p>Viernes — 10:00 a 18:00</p>
+    <p className="text-gray-500 italic mt-2">Sábados y domingos cerrado</p>
+  </div>
+</div>
     </div>
   </div>
 

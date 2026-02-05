@@ -10,6 +10,7 @@ export const footerData = {
         { label: "Galería", href: "/gallery" },
     { label: "Nosotros", href: "/about" },
     { label: "Contacto", href: "/contact" },
+     { label: "Cita online", href: "/cita" },
   ],
   social: [
     {
@@ -56,6 +57,17 @@ export default function Footer() {
                        </div>
                      </div>
             </Link>
+            <div>
+  <p className="font-semibold text-black mt-4">Horario:</p>
+  <div className="space-y-1 text-xs">
+    <p>Lunes — 10:00 a 13:00 • 15:00 a 20:00</p>
+    <p>Martes — 10:00 a 13:00 • 15:00 a 20:00</p>
+    <p>Miércoles — 10:00 a 18:00</p>
+    <p>Jueves — 10:00 a 13:00 • 15:00 a 20:00</p>
+    <p>Viernes — 10:00 a 18:00</p>
+    <p className="text-gray-500 italic mt-2">Sábados y domingos cerrado</p>
+  </div>
+</div>
           </div>
 
           {/* GRID */}
@@ -103,6 +115,7 @@ export default function Footer() {
                 ))}
               </ul>
             </div>
+            
           </div>
         </div>
 

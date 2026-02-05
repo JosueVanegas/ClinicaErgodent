@@ -6,12 +6,12 @@ import { motion, useInView } from "framer-motion";
 export default function StatsSection() {
   return (
     <section className="w-full bg-white py-10">
-      <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+      <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 text-center">
         
         <StatItem prelabel="+ " number={40} label="Años de experiencia" />
         <StatItem number={100} postlabel="%" label="Clientes satisfechos" />
         <StatItem number={24} postlabel="/7" label="Atención de urgencias" />
-
+<StatItem number={4} postlabel=".7/5" label="Puntuación media ⭐" />
 
       </div>
     </section>

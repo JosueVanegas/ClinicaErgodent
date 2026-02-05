@@ -7,8 +7,8 @@ const ContactPage = () => {
   return (
     <main>
      <ContactForm />
-     <ContactHero/>
      <EmergencyCTA></EmergencyCTA>
+          <ContactHero/>
     </main>
   );
 }

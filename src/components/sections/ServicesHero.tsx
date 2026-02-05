@@ -117,7 +117,7 @@ const ServicesHero = () => {
                 </div>
                  <Link
         href="/service"
-        className=' px-4 py-3 w-32 text-center rounded-xl cursor-pointer text-white text-sm mt-8 bg-primary'
+        className=' px-4 py-3 w-32 text-center rounded-full cursor-pointer text-white text-sm mt-8 bg-primary'
     >
         ver todos
     </Link>

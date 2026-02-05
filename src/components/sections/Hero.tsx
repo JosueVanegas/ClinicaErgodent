@@ -30,7 +30,7 @@ cuidando cada detalle para que tu sonrisa refleje salud y confianza.
           <div className="mt-10 flex items-center gap-4">
             <Link
               href="/contact"
-              className="px-8 py-4 bg-primary text-white rounded-xl text-md font-semibold shadow-lg hover:bg-primary/80 transition"
+              className="px-8 py-4 bg-primary text-white rounded-full text-md font-semibold shadow-lg hover:bg-primary/80 transition"
             >
               Contactar
             </Link>
@@ -38,7 +38,7 @@ cuidando cada detalle para que tu sonrisa refleje salud y confianza.
             <Link
              
               href="/about"
-              className="px-8 py-4 border border-primary text-primary rounded-xl text-md font-semibold hover:bg-blue-50 transition"
+              className="px-8 py-4 border border-primary text-primary rounded-full text-md font-semibold hover:bg-blue-50 transition"
             >
               Nosotros
             </Link>

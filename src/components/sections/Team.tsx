@@ -17,7 +17,7 @@ export default function Team() {
         <h3 className="text-sm text-primary/80 font-semibold uppercase tracking-wide">
           Nuestro equipo de
         </h3>
-        <h1 className="text-5xl font-bold text-black mt-1">
+        <h1 className="text-6xl font-bold text-black mt-1">
            Odontólogos
         </h1>
         <p className="text-gray-500 mt-3 max-w-xl mx-auto text-sm">
@@ -45,7 +45,7 @@ export default function Team() {
                 ${position}
               `}
             >
-              <div className="bg-white rounded-2xl p-6 w-72 h-88 shadow-md border border-blue-100">
+              <div className="bg-white rounded-2xl p-6 w-72 h-88  border border-blue-100">
                 <img
                   src={doc.image}
                   alt={doc.name}

@@ -4,12 +4,11 @@ import { useState } from "react";
 import { TbArrowRight, TbArrowLeft } from "react-icons/tb";
 
 export default function Team() {
- 
-
   const [index, setIndex] = useState(0);
 
   const next = () => setIndex((prev) => (prev + 1) % Employees.length);
-  const prev = () => setIndex((prev) => (prev - 1 + Employees.length) % Employees.length);
+  const prev = () =>
+    setIndex((prev) => (prev - 1 + Employees.length) % Employees.length);
 
   return (
     <section className="py-10 ">
@@ -17,9 +16,7 @@ export default function Team() {
         <h3 className="text-sm text-primary/80 font-semibold uppercase tracking-wide">
           Nuestro equipo de
         </h3>
-        <h1 className="text-6xl font-bold text-black mt-1">
-           Odontólogos
-        </h1>
+        <h1 className="text-6xl font-bold text-black mt-1">Odontólogos</h1>
         <p className="text-gray-500 mt-3 max-w-xl mx-auto text-sm">
           Profesionales con experiencia.
         </p>
@@ -28,7 +25,8 @@ export default function Team() {
       <div className="relative w-full h-100 py-10 flex justify-center items-center overflow-hidden">
         {Employees.map((doc, i) => {
           const isActive = i === index;
-          const isPrev = i === (index - 1 + Employees.length) % Employees.length;
+          const isPrev =
+            i === (index - 1 + Employees.length) % Employees.length;
           const isNext = i === (index + 1) % Employees.length;
 
           let position = "translate-x-[200%] opacity-0 scale-75 z-0";

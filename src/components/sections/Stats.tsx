@@ -6,19 +6,26 @@ import { motion, useInView } from "framer-motion";
 export default function StatsSection() {
   return (
     <section className="w-full bg-white py-10">
-      <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 text-center">
-        
+      <div className="max-w-7xl mx-auto px-6 grid grid-cols-1   md:grid-cols-3 gap-12 text-center">
         <StatItem prelabel="+ " number={40} label="Años de experiencia" />
         <StatItem number={100} postlabel="%" label="Clientes satisfechos" />
         <StatItem number={24} postlabel="/7" label="Atención de urgencias" />
-<StatItem number={4} postlabel=".7/5" label="Puntuación media ⭐" />
-
       </div>
     </section>
   );
 }
 
-function StatItem({ prelabel, number, postlabel, label }: { prelabel?: string; number: number; postlabel?: string; label: string }) {
+function StatItem({
+  prelabel,
+  number,
+  postlabel,
+  label,
+}: {
+  prelabel?: string;
+  number: number;
+  postlabel?: string;
+  label: string;
+}) {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true }); // ← solo una vez
   const [count, setCount] = useState(0);
@@ -51,7 +58,9 @@ function StatItem({ prelabel, number, postlabel, label }: { prelabel?: string; n
         transition={{ duration: 0.6 }}
         className="text-7xl font-bold text-black"
       >
-      {prelabel}{count}{postlabel}
+        {prelabel}
+        {count}
+        {postlabel}
       </motion.span>
 
       <motion.p

@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import Link from "next/link";
 import { AiFillInstagram } from "react-icons/ai";
 import Image from "next/image";
@@ -7,10 +7,10 @@ export const footerData = {
   menu: [
     { label: "Inicio", href: "/" },
     { label: "Especialidades", href: "/service" },
-        { label: "Galería", href: "/gallery" },
+    { label: "Galería", href: "/gallery" },
     { label: "Nosotros", href: "/about" },
     { label: "Contacto", href: "/contact" },
-     { label: "Cita online", href: "/cita" },
+    { label: "Cita online", href: "/cita" },
   ],
   social: [
     {
@@ -22,7 +22,7 @@ export const footerData = {
       label: "Google maps",
       href: "https://maps.app.goo.gl/v1rSNXqDsU75eCMP6",
       icon: "Google Maps",
-    }
+    },
   ],
   legal: [
     { label: "Política de privacidad", href: "/legal/privacy" },
@@ -31,7 +31,6 @@ export const footerData = {
   ],
   website: "clinicaergodent.es",
 };
-
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -44,30 +43,36 @@ export default function Footer() {
           <div className="mb-6 lg:mb-0">
             <Link href="/" className="flex items-center">
               <div className="flex items-center gap-2">
-                       <Image
-                         src="/favicon.svg"
-                         alt="Logo"
-                         width={60}
-                         height={60}
-                         className="object-contain hidden lg:block"
-                       />
-                       <div className="hidden lg:block">
-                         <span className="text-accent text-4xl font-bold">ergo</span>
-                         <span className="text-gray-800 text-4xl font-bold pl-1">dent</span>
-                       </div>
-                     </div>
+                <Image
+                  src="/favicon.svg"
+                  alt="Logo"
+                  width={60}
+                  height={60}
+                  className="object-contain hidden lg:block"
+                />
+                <div className="hidden lg:block">
+                  <span className="text-accent text-4xl font-bold">ergo</span>
+                  <span className="text-gray-800 text-4xl font-bold pl-1">
+                    dent
+                  </span>
+                </div>
+              </div>
             </Link>
             <div>
-  <p className="font-semibold text-black mt-4">Horario:</p>
-  <div className="space-y-1 text-xs">
-    <p>Lunes — 10:00 a 13:00 • 15:00 a 20:00</p>
-    <p>Martes — 10:00 a 13:00 • 15:00 a 20:00</p>
-    <p>Miércoles — 10:00 a 18:00</p>
-    <p>Jueves — 10:00 a 13:00 • 15:00 a 20:00</p>
-    <p>Viernes — 10:00 a 18:00</p>
-    <p className="text-gray-500 italic mt-2">Sábados y domingos cerrado</p>
-  </div>
-</div>
+              <p className="font-semibold text-black mt-4 md:block hidden ">
+                Horario:
+              </p>
+              <div className="space-y-1 text-xs  md:block hidden">
+                <p>Lunes — 10:00 a 13:00 • 15:00 a 20:00</p>
+                <p>Martes — 10:00 a 13:00 • 15:00 a 20:00</p>
+                <p>Miércoles — 10:00 a 16:00</p>
+                <p>Jueves — 10:00 a 13:00 • 15:00 a 20:00</p>
+                <p>Viernes — 10:00 a 16:00</p>
+                <p className="text-gray-500 italic mt-2">
+                  Sábados y domingos cerrado
+                </p>
+              </div>
+            </div>
           </div>
 
           {/* GRID */}
@@ -88,13 +93,15 @@ export default function Footer() {
 
             {/* SOCIAL */}
             <div>
-              <h2 className="mb-6 text-sm font-semibold uppercase">
-                Síguenos
-              </h2>
+              <h2 className="mb-6 text-sm font-semibold uppercase">Síguenos</h2>
               <ul className="font-medium">
                 {footerData.social.map((item, i) => (
                   <li key={i} className="mb-4">
-                    <a target="_blank" href={item.href} className="hover:underline">
+                    <a
+                      target="_blank"
+                      href={item.href}
+                      className="hover:underline"
+                    >
                       {item.label}
                     </a>
                   </li>
@@ -115,7 +122,6 @@ export default function Footer() {
                 ))}
               </ul>
             </div>
-            
           </div>
         </div>
 
@@ -152,10 +158,7 @@ export default function Footer() {
       </div>
       {/* SIGNATURE */}
       <div className="text-center pt-5">
-        <a
-          className="text-[10px]"
-          href="https://kioko.es"
-        >
+        <a className="text-[10px]" href="https://kioko.es">
           hecho con ❤️ <span className="text-accent">@kioko</span>
         </a>
       </div>

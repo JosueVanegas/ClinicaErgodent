@@ -1,5 +1,5 @@
 "use client";
-import { BiPhoneCall } from "react-icons/bi"; 
+import { BiPhoneCall } from "react-icons/bi";
 import { FaImages } from "react-icons/fa";
 import { MdMedicalServices } from "react-icons/md";
 import { AiFillInfoCircle, AiFillHome } from "react-icons/ai";
@@ -14,18 +14,37 @@ export default function Navbar() {
 
   const navItems = [
     { id: "home", label: "Inicio", href: "/" },
-    { id: "Servicios", label: "Servicios", href: "/service" },
+    { id: "Tratamientos", label: "Tratamientos", href: "/service" },
     { id: "galería", label: "Galería", href: "/gallery" },
     { id: "nosotros", label: "Nosotros", href: "/about" },
-      { id: "Contacto", label: "Contacto", href: "/contact" },
   ];
 
   const mobileItems = [
     { id: "home", label: "Inicio", href: "/", icon: <AiFillHome size={22} /> },
-    { id: "Servicios", label: "Servicios", href: "/service", icon: <MdMedicalServices size={22} /> },
-    { id: "galería", label: "Galería", href: "/gallery", icon: <FaImages size={22} /> },
-    { id: "nosotros", label: "Nosotros", href: "/about", icon: <AiFillInfoCircle size={22} /> },
-    { id: "contacto", label: "Contacto", href: "/contact", icon: <BiPhoneCall size={22} /> },
+    {
+      id: "Tratamientos",
+      label: "Tratamientos",
+      href: "/service",
+      icon: <MdMedicalServices size={22} />,
+    },
+    {
+      id: "galería",
+      label: "Galería",
+      href: "/gallery",
+      icon: <FaImages size={22} />,
+    },
+    {
+      id: "nosotros",
+      label: "Nosotros",
+      href: "/about",
+      icon: <AiFillInfoCircle size={22} />,
+    },
+    {
+      id: "contacto",
+      label: "Contacto",
+      href: "/contact",
+      icon: <BiPhoneCall size={22} />,
+    },
   ];
 
   // Detectar cuál tab está activo según la URL
@@ -43,7 +62,7 @@ export default function Navbar() {
         transition={{ duration: 0.2 }}
       >
         {/* Logo */}
-        <div className="flex items-center gap-2">
+        <Link href="/" className="flex items-center gap-2">
           <Image
             src="/favicon.svg"
             alt="Logo"
@@ -55,7 +74,7 @@ export default function Navbar() {
             <span className="text-accent text-4xl font-bold">ergo</span>
             <span className="text-gray-800 text-4xl font-bold pl-1">dent</span>
           </div>
-        </div>
+        </Link>
 
         {/* NAV CENTRADO */}
         <ul
@@ -82,15 +101,15 @@ export default function Navbar() {
         {/* Botón Contactar */}
         <Link
           href="/cita"
-          className="px-10 py-2 rounded-full text-white font-semibold bg-primary hover:bg-primary/80 transition shadow-md hidden md:block"
+          className="px-10 py-4 rounded-full text-white font-semibold bg-primary hover:bg-primary/80 transition shadow-md hidden md:block"
         >
-        Agendar cita
+          Pedir cita
         </Link>
       </motion.nav>
 
       {/* MOBILE TOP BAR */}
       <div className="md:hidden fixed top-0 left-0 w-full z-50 bg-white flex justify-between items-center px-10 py-4">
-        <div className="flex items-center gap-2">
+        <Link href="/" className="flex items-center gap-2">
           <Image
             src="/favicon.svg"
             alt="Logo"
@@ -102,13 +121,13 @@ export default function Navbar() {
             <span className="text-accent text-2xl font-bold">ergo</span>
             <span className="text-gray-800 text-2xl font-bold pl-1">dent</span>
           </div>
-        </div>
+        </Link>
 
         <Link
           href="/cita"
           className="px-4 py-2 text-sm rounded-full text-white font-semibold bg-primary hover:bg-primary/80 transition shadow-md"
         >
-          Agendar cita
+          Pedir cita
         </Link>
       </div>
 

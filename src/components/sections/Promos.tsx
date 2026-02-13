@@ -86,11 +86,6 @@ export default function PromoBannerCarousel() {
                   initial="enter"
                   animate="center"
                   exit="exit"
-                  transition={{
-                    type: "spring",
-                    stiffness: 300,
-                    damping: 30,
-                  }}
                   className="relative w-full h-75 sm:h-122.5 md:h-130 flex items-center justify-center p-8"
                 >
                   <Image
@@ -110,7 +105,7 @@ export default function PromoBannerCarousel() {
                 className="absolute bottom-0 left-0 h-1 bg-primary rounded-full"
                 initial={{ width: "0%" }}
                 animate={{ width: "100%" }}
-                transition={{ duration: 6, ease: "linear" }}
+                transition={{ duration: 4, ease: "linear" }}
                 key={index}
               />
             )}

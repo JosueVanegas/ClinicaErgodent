@@ -33,7 +33,7 @@ export default function Brands() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="bg-white rounded-2xl border-2 border-blue-100 p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
+            className="bg-white rounded-2xl p-8 "
           >
             <div className="flex items-center gap-3 mb-6">
               <div className="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center">
@@ -45,13 +45,12 @@ export default function Brands() {
             </div>
 
             <p className="text-sm text-slate-600 mb-8">
-              Trabajamos con los principales seguros dentales. Consulta tu
-              cobertura con nosotros.
+              Consulta tu cobertura con nosotros.
             </p>
 
             {/* Logos de seguros */}
-            <div className="space-y-4">
-              <div className="bg-gray-50 rounded-xl p-6 flex items-center justify-center hover:bg-gray-100 transition-colors border border-gray-200">
+            <div className="space-y-4 grid grid-cols-1 grid-rows-3 h-full">
+              <div className=" flex items-center justify-center ">
                 <div className="relative h-16 w-48">
                   <Image
                     src="/brands/giradental.png"
@@ -62,7 +61,7 @@ export default function Brands() {
                 </div>
               </div>
 
-              <div className="bg-gray-50 rounded-xl p-6 flex items-center justify-center hover:bg-gray-100 transition-colors border border-gray-200">
+              <div className=" flex items-center justify-center ">
                 <div className="relative h-16 w-48">
                   <Image
                     src="/brands/segurosatocha.png"

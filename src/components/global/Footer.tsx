@@ -6,10 +6,9 @@ export const footerData = {
   brand: "Clínica Familiar Ergodent",
   menu: [
     { label: "Inicio", href: "/" },
-    { label: "Especialidades", href: "/service" },
+    { label: "Tratamientos", href: "/service" },
     { label: "Galería", href: "/gallery" },
     { label: "Nosotros", href: "/about" },
-    { label: "Contacto", href: "/contact" },
     { label: "Cita online", href: "/cita" },
   ],
   social: [

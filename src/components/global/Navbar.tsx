@@ -39,12 +39,6 @@ export default function Navbar() {
       href: "/about",
       icon: <AiFillInfoCircle size={22} />,
     },
-    {
-      id: "contacto",
-      label: "Contacto",
-      href: "/contact",
-      icon: <BiPhoneCall size={22} />,
-    },
   ];
 
   // Detectar cuál tab está activo según la URL

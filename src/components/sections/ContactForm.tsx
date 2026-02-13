@@ -105,7 +105,7 @@ ${form.message || "—"}
 
   return (
     <>
-      <section className="px-4 my-10 md:my-20 flex justify-center">
+      <section className="px-4 mt-10 mb-32 md:mt-20 flex justify-center">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}

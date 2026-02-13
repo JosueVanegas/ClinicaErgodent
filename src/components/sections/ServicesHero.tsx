@@ -244,11 +244,6 @@ const ServicesHero = () => {
                 initial="enter"
                 animate="center"
                 exit="exit"
-                transition={{
-                  type: "spring",
-                  stiffness: 300,
-                  damping: 30,
-                }}
                 className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 px-6"
               >
                 {PatientProblems.slice(

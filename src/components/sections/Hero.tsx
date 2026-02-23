@@ -7,27 +7,26 @@ import ToothModel from "../animates/Tooth3D";
 export default function Hero() {
   return (
     <section className="relative w-full overflow-hidden  text-sm text-gray-500">
-      <div className="max-w-7xl mx-auto px-10 md:pb-4 flex md:flex-row flex-col items-center gap-2 md:gap-20 overflow-hidden">
+      <div className="max-w-7xl mx-auto px-10 md:pb-4 flex xl:flex-row flex-col items-center gap-2 md:gap-20 overflow-hidden">
         {/* Texto */}
         <motion.div
           className="flex-1 "
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: "easeOut" }}
+          transition={{ duration: 0.4, ease: "easeOut" }}
         >
-          <h1 className="text-6xl md:text-7xl font-bold text-black ">
-            40 años <br />
-            cuidando sonrisas
+          <h1 className="text-6xl md:text-7xl md:text-start text-center font-bold text-black ">
+            40 años cuidando sonrisas
           </h1>
-          <p className="text-accent text-2xl mt-5">
+          <p className="text-accent text-sm my-2 md:text-start text-center">
             Primera valoración sin compromiso.
           </p>
-          <p className=" text-sm text-gray-600 leading-relaxed">
+          <p className=" text-sm text-gray-600 leading-relaxed md:text-start text-center">
             Odontología de confianza con experiencia real, tecnología avanzada y
             un trato humano que marca la diferencia.
           </p>
 
-          <div className="mt-10 flex items-center gap-4">
+          <div className="mt-10 flex items-center md:justify-start justify-center gap-4">
             <Link
               href="/cita"
               className="px-8 py-4 bg-primary text-white rounded-full text-md font-semibold shadow-lg hover:bg-primary/80 transition"

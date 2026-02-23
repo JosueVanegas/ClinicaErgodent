@@ -8,7 +8,6 @@ export const footerData = {
     { label: "Inicio", href: "/" },
     { label: "Tratamientos", href: "/service" },
     { label: "Galería", href: "/gallery" },
-    { label: "Nosotros", href: "/about" },
     { label: "Cita online", href: "/cita" },
   ],
   social: [

@@ -16,7 +16,6 @@ export default function Navbar() {
     { id: "home", label: "Inicio", href: "/" },
     { id: "Tratamientos", label: "Tratamientos", href: "/service" },
     { id: "galería", label: "Galería", href: "/gallery" },
-    { id: "nosotros", label: "Nosotros", href: "/about" },
   ];
 
   const mobileItems = [
@@ -32,12 +31,6 @@ export default function Navbar() {
       label: "Galería",
       href: "/gallery",
       icon: <FaImages size={22} />,
-    },
-    {
-      id: "nosotros",
-      label: "Nosotros",
-      href: "/about",
-      icon: <AiFillInfoCircle size={22} />,
     },
   ];
 

@@ -6,14 +6,14 @@ import { MdSpatialAudioOff } from "react-icons/md";
 import Link from "next/link";
 export default function WhyChooseUs() {
   return (
-    <div className="bg-base-100 py-8 sm:py-16 lg:py-10">
+    <div className="bg-base-100 py-8 sm:py-16 lg:py-10  overflow-hidden">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col items-center justify-between gap-6 lg:flex-row lg:gap-20">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="w-full max-w-sm"
+            className="w-full max-w-lg "
           >
             <img src="/whyus.png" alt="Porque nosotros" className="w-full " />
           </motion.div>

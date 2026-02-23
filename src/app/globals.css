@@ -2,33 +2,45 @@
 
 /* Variables globales del tema */
 :root {
-  --background: #ffffff;
-  --foreground: #050315;
-  --primary: #004353;
-  --secondary: #5caf97;
-  --accent: #27b9f8;
-  scroll-behavior: smooth;
+    --background: #ffffff;
+    --foreground: #050315;
+    --primary: #004353;
+    --secondary: #5caf97;
+    --accent: #27b9f8;
+    scroll-behavior: smooth;
 }
 
 /* Configuración del tema para Tailwind */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-primary: var(--primary);
-  --color-secondary: var(--secondary);
-  --color-accent: var(--accent);
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --color-primary: var(--primary);
+    --color-secondary: var(--secondary);
+    --color-accent: var(--accent);
 }
-body{
+body {
     background: var(--background);
-  color: var(--foreground);
+    color: var(--foreground);
 }
 /* Fuente global */
-body, p, h1, h2, h3, h4, h5, h6, span, a, li, div {
-  font-family: var(--font-inter), sans-serif !important;
-
+body,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+span,
+a,
+li,
+div {
+    font-family: var(--font-inter), sans-serif !important;
 }
 
 /* Para código, mantenemos monospace */
-code, pre {
-  font-family: var(--font-geist-mono), monospace; /* opcional, o cambia a Consolas si quieres */
+code,
+pre {
+    font-family:
+        var(--font-geist-mono), monospace; /* opcional, o cambia a Consolas si quieres */
 }

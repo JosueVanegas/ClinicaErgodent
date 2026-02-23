@@ -3,8 +3,8 @@ import "./globals.css";
 import Navbar from "@/components/global/Navbar";
 import Footer from "@/components/global/Footer";
 import CookieBanner from "@/components/global/CookieBanner";
-  import { Inter } from "next/font/google";
-import WhatsappButton from "@/components/global/WhatsappButton";
+import { Inter } from "next/font/google";
+import Chat from "@/components/bot/Chat";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -28,8 +28,7 @@ export const metadata: Metadata = {
     "periodoncia",
     "ergodent",
   ],
-  icons:["/logo.png"
-  ],
+  icons: ["/logo.png"],
   alternates: { canonical: "https://clinicaergodent.es" },
   openGraph: {
     title: "Clínica Dental Ergodent",
@@ -39,7 +38,14 @@ export const metadata: Metadata = {
     siteName: "Ergodent",
     locale: "es_ES",
     type: "website",
-    images: [{ url: "/logo.png", width: 1200, height: 630, alt: "Clínica Dental Ergodent" }],
+    images: [
+      {
+        url: "/logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Clínica Dental Ergodent",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
@@ -51,7 +57,11 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   const schema = {
     "@context": "https://schema.org",
     "@type": "Dentist",
@@ -83,11 +93,52 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     ],
   };
 
-
-
-
   return (
     <html lang="es">
+      <head>
+        {/* JSON-LD global para la clínica */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Dentist",
+              name: "Clínica Dental Ergodont",
+              url: "https://tudominio.es",
+              telephone: "+34638662485",
+              email: "clinicaergodent@gmail.com",
+              address: {
+                "@type": "PostalAddress",
+                streetAddress: "C. Real, 34, Planta 1 oficina 7",
+                addressLocality: "Collado Villalba",
+                addressRegion: "Madrid",
+                postalCode: "28400",
+                addressCountry: "ES",
+              },
+              openingHoursSpecification: [
+                {
+                  "@type": "OpeningHoursSpecification",
+                  dayOfWeek: ["Monday", "Tuesday", "Thursday"],
+                  opens: "10:00",
+                  closes: "20:00",
+                },
+                {
+                  "@type": "OpeningHoursSpecification",
+                  dayOfWeek: ["Wednesday", "Friday"],
+                  opens: "10:00",
+                  closes: "18:00",
+                },
+              ],
+              priceRange: "€€",
+              medicalSpecialty: [
+                "Dentistry",
+                "Orthodontics",
+                "CosmeticDentistry",
+              ],
+            }),
+          }}
+        />
+      </head>
       <body className={`${inter.variable} antialiased`}>
         <Navbar />
         <div className="pt-20">{children}</div>
@@ -95,7 +146,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
         />
-        <WhatsappButton></WhatsappButton>
+        <Chat />
         <CookieBanner />
         <Footer />
       </body>

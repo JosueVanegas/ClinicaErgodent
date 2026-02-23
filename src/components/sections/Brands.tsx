@@ -6,7 +6,7 @@ import { TbCreditCard, TbShieldCheck, TbCalendar } from "react-icons/tb";
 
 export default function Brands() {
   return (
-    <section className="py-20 px-4 bg-gradient-to-b from-blue-50/30 to-white">
+    <section className="py-20 px-4 bg-linear-to-b from-blue-50/30 to-white overflow-hidden">
       <div className="max-w-7xl mx-auto">
         {/* Header Principal */}
         <motion.div

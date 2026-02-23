@@ -3,9 +3,10 @@ import EmergencyCTA from "@/components/sections/EmergencyCTA";
 import Timeline from "@/components/sections/Timeline";
 
 export const metadata = {
-  title: "Tratamientos Dentales en CIUDAD | Implantes, Ortodoncia y Estética",
+  title:
+    "Tratamientos Dentales en Collado villalba - Madrid | Implantes, Ortodoncia y Estética",
   description:
-    "Descubre nuestros tratamientos dentales en CIUDAD: implantes dentales, ortodoncia invisible, estética dental y urgencias. Atención profesional y personalizada.",
+    "Descubre nuestros tratamientos dentales en Collado villalba - Madrid: implantes dentales, ortodoncia invisible, estética dental y urgencias. Atención profesional y personalizada.",
 };
 
 export default function ServicesPage() {
@@ -13,10 +14,11 @@ export default function ServicesPage() {
     <main className="py-5 md:py-20 px-6 md:px-20">
       {/* H1 SEO OCULTO */}
       <section className="sr-only">
-        <h1>Tratamientos dentales en CIUDAD</h1>
+        <h1>Tratamientos dentales en Collado villalba - Madrid</h1>
         <p>
           Clínica dental especializada en implantes dentales, ortodoncia
-          invisible, estética dental y urgencias odontológicas en CIUDAD.
+          invisible, estética dental y urgencias odontológicas en Collado
+          villalba - Madrid.
         </p>
       </section>
 
@@ -38,7 +40,9 @@ export default function ServicesPage() {
 
       {/* CTA */}
       <section className="sr-only">
-        <h2>Pide cita para tratamientos dentales en CIUDAD</h2>
+        <h2>
+          Pide cita para tratamientos dentales en Collado villalba - Madrid
+        </h2>
       </section>
 
       <Promos />

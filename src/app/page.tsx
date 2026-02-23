@@ -15,9 +15,10 @@ import ContactForm from "@/components/sections/ContactForm";
 
 /* SEO METADATA */
 export const metadata = {
-  title: "Clínica Dental en CIUDAD | Implantes, Ortodoncia y Estética Dental",
+  title:
+    "Clínica Dental en Collado villalba - madrid | Implantes, Ortodoncia y Estética Dental",
   description:
-    "Clínica dental en CIUDAD especializada en implantes dentales, ortodoncia invisible, carillas y blanqueamiento dental. Atención profesional y personalizada.",
+    "Clínica dental en Collado villalba - madrid especializada en implantes dentales, ortodoncia invisible, carillas y blanqueamiento dental. Atención profesional y personalizada.",
 };
 
 export default function Home() {
@@ -26,8 +27,8 @@ export default function Home() {
       {/* H1 SEO – OCULTO VISUALMENTE */}
       <section className="sr-only">
         <h1>
-          Clínica dental en CIUDAD especializada en implantes dentales,
-          ortodoncia y estética dental
+          Clínica dental en Collado villalba - madrid especializada en implantes
+          dentales, ortodoncia y estética dental
         </h1>
       </section>
 
@@ -39,7 +40,7 @@ export default function Home() {
 
       {/* SERVICIOS – SEO */}
       <section className="sr-only">
-        <h2>Tratamientos dentales en CIUDAD</h2>
+        <h2>Tratamientos dentales en Collado villalba - madrid</h2>
       </section>
       <ServicesHero />
 
@@ -47,11 +48,13 @@ export default function Home() {
 
       {/* ABOUT + AUTORIDAD – SEO */}
       <section className="sr-only">
-        <h2>Dentistas en CIUDAD con atención personalizada</h2>
+        <h2>
+          Dentistas en Collado villalba - madrid con atención personalizada
+        </h2>
         <p>
-          En nuestra clínica dental en CIUDAD ofrecemos tratamientos de
-          implantes dentales, ortodoncia invisible, estética dental y urgencias
-          con tecnología avanzada y un trato cercano.
+          En nuestra clínica dental en Collado villalba - madrid ofrecemos
+          tratamientos de implantes dentales, ortodoncia invisible, estética
+          dental y urgencias con tecnología avanzada y un trato cercano.
         </p>
       </section>
 
@@ -63,7 +66,7 @@ export default function Home() {
 
       {/* EQUIPO – SEO */}
       <section className="sr-only">
-        <h2>Equipo de dentistas profesionales en CIUDAD</h2>
+        <h2>Equipo de dentistas profesionales en Collado villalba - madrid</h2>
       </section>
       <Team />
 
@@ -73,7 +76,9 @@ export default function Home() {
 
       {/* CONTACTO – SEO */}
       <section className="sr-only">
-        <h2>Pide cita en nuestra clínica dental en CIUDAD</h2>
+        <h2>
+          Pide cita en nuestra clínica dental en Collado villalba - madrid
+        </h2>
       </section>
       <ContactForm />
       <ContactHero />
@@ -95,7 +100,7 @@ export default function Home() {
             address: {
               "@type": "PostalAddress",
               streetAddress: "DIRECCIÓN",
-              addressLocality: "CIUDAD",
+              addressLocality: "Collado villalba - madrid",
               addressRegion: "PROVINCIA",
               postalCode: "00000",
               addressCountry: "ES",

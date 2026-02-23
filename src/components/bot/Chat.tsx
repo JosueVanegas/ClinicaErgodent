@@ -1,8 +1,16 @@
 "use client";
+// ============================================================
+//  Chat.tsx — Widget de reservas Clínica Ergodent
+//  Todo en un archivo: UI + estilos + lógica del bot
+//  Uso: <Chat /> en tu layout.tsx  |  kioko.es
+// ============================================================
 
 import { useState, useEffect, useRef, useCallback } from "react";
 import { CONFIG } from "./ChatConfig";
 
+// ─────────────────────────────────────────────────────────────
+//  TIPOS
+// ─────────────────────────────────────────────────────────────
 type MsgType = "bot" | "user" | "buttons" | "whatsapp" | "maps" | "loading";
 
 interface Btn {
@@ -26,6 +34,9 @@ interface Session {
   bookingStep: number;
 }
 
+// ─────────────────────────────────────────────────────────────
+//  ICONOS SVG (inline, sin dependencias)
+// ─────────────────────────────────────────────────────────────
 const IcWA = ({ size = 26 }: { size?: number }) => (
   <svg viewBox="0 0 32 32" fill="currentColor" width={size} height={size}>
     <path d="M16 0C7.163 0 0 7.163 0 16c0 2.833.737 5.489 2.027 7.8L0 32l8.44-2.012A15.93 15.93 0 0016 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.333a13.27 13.27 0 01-6.773-1.853l-.485-.287-5.009 1.194 1.216-4.875-.315-.5A13.27 13.27 0 012.667 16C2.667 8.636 8.636 2.667 16 2.667S29.333 8.636 29.333 16 23.364 29.333 16 29.333zm7.27-9.927c-.398-.2-2.355-1.162-2.72-1.294-.366-.133-.633-.2-.9.2-.267.398-1.033 1.294-1.266 1.56-.233.267-.466.3-.865.1-.398-.2-1.682-.62-3.203-1.978-1.184-1.057-1.983-2.362-2.215-2.76-.233-.398-.025-.613.175-.811.18-.178.398-.466.597-.699.2-.233.266-.4.4-.666.133-.267.066-.5-.033-.699-.1-.2-.9-2.167-1.233-2.967-.325-.78-.655-.674-.9-.687-.233-.012-.5-.015-.766-.015s-.7.1-1.066.5c-.366.4-1.4 1.367-1.4 3.333s1.433 3.867 1.633 4.133c.2.267 2.82 4.3 6.833 6.033.955.413 1.7.659 2.282.843.959.304 1.833.261 2.523.158.77-.115 2.355-.963 2.688-1.893.333-.93.333-1.727.233-1.893-.1-.167-.366-.267-.765-.467z" />
@@ -85,7 +96,7 @@ const STYLES = `
 
   /* ── Ventana ── */
   .erg-window {
-    position: fixed; bottom: 188px; right: 22px;
+    position: fixed; bottom: 88px; right: 22px;
     width: 344px; max-height: 570px;
     border-radius: 24px; overflow: hidden;
     display: flex; flex-direction: column;
@@ -244,7 +255,7 @@ const STYLES = `
 
   /* ── FAB ── */
   .erg-fab {
-    position: fixed; bottom: 122px; right: 22px; z-index: 9999;
+    position: fixed; bottom: 22px; right: 22px; z-index: 9999;
     width: 58px; height: 58px; border-radius: 50%;
     background: linear-gradient(135deg, #25D366, #064e45);
     border: none; cursor: pointer; display: flex; align-items: center; justify-content: center;
@@ -271,7 +282,7 @@ const STYLES = `
 
   /* ── Hint ── */
   .erg-hint {
-    position: fixed; bottom: 188px; right: 90px;
+    position: fixed; bottom: 88px; right: 90px;
     background: white; border-radius: 16px 16px 2px 16px;
     padding: 9px 14px; font-size: 13px; color: #1a1a1a;
     box-shadow: 0 4px 20px rgba(0,0,0,.14);
@@ -287,12 +298,17 @@ const STYLES = `
   .erg-hint span:nth-child(2) { animation: erg-bounce 1.2s .2s infinite; }
   .erg-hint span:nth-child(3) { animation: erg-bounce 1.2s .4s infinite; }
 
-  /* ── Responsive mobile ── */
-  @media (max-width: 480px) {
-    .erg-window { right:0; bottom:0; width:100vw; max-height:90vh; border-radius:22px 22px 0 0; transform-origin:bottom center; }
-    .erg-hint, .erg-fab { bottom: 116px; }
-    .erg-hint { right:82px; bottom: 180px; }
-    .erg-fab { right:16px; }
+  @media (max-width: 880px) {
+    .erg-window {
+      right: 20 !important;
+      bottom: 180px !important; /* subido 100px */
+      width: 70vw !important;
+      max-height: calc(90vh - 120px) !important;
+      border-radius: 22px 22px 22px 22px !important;
+      transform-origin: bottom center !important;
+    }
+    .erg-fab   { bottom: 120px !important; right: 16px !important; }
+    .erg-hint  { bottom: 160px !important; right: 80px !important; } /* hint también subido */
   }
 `;
 

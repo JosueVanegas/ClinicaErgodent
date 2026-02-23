@@ -303,7 +303,7 @@ const STYLES = `
       right: 20 !important;
       bottom: 180px !important; /* subido 100px */
       width: 70vw !important;
-      max-height: calc(90vh - 120px) !important;
+      max-height: calc(75vh - 120px) !important;
       border-radius: 22px 22px 22px 22px !important;
       transform-origin: bottom center !important;
     }
@@ -686,9 +686,15 @@ export default function Chat() {
       <div className={`erg-window ${open ? "open" : ""}`}>
         {/* Header */}
         <div className="erg-header">
-          <div className="erg-avatar">
-            {CONFIG.brand.avatar}
-            <div className="erg-avatar-dot" />
+          <div
+            className="erg-avatar"
+            style={{ padding: 0, overflow: "hidden" }}
+          >
+            <img
+              src="/favicon.png"
+              alt="Logo"
+              style={{ width: "100%", height: "100%", objectFit: "cover" }}
+            />
           </div>
           <div style={{ flex: 1 }}>
             <div className="erg-hname">{CONFIG.brand.name}</div>

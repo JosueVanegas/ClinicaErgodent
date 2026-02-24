@@ -18,19 +18,20 @@ const certificates = [
 export default function CertificatesSection() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true });
-  const [activeCert, setActiveCert] = useState<null | typeof certificates[0]>(null);
+  const [activeCert, setActiveCert] = useState<null | (typeof certificates)[0]>(
+    null,
+  );
 
   return (
     <>
-      <section className="w-full  py-16">
-        <div className="max-w-6xl mx-auto px-6">
-          
+      <section className="w-full  py-10 ">
+        <div className="max-w-7xl mx-auto px-6">
           {/* Título */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.6 }}
-            className="text-center mb-12"
+            className="text-start mb-12"
           >
             <h2 className="text-3xl font-semibold text-gray-900">
               Certificaciones y Acreditaciones
@@ -41,10 +42,7 @@ export default function CertificatesSection() {
           </motion.div>
 
           {/* Grid */}
-          <div
-            ref={ref}
-            className="grid grid-cols-2 md:grid-cols-4 gap-8"
-          >
+          <div ref={ref} className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {certificates.map((cert, index) => (
               <motion.div
                 key={index}
@@ -63,7 +61,6 @@ export default function CertificatesSection() {
                     className="object-contain"
                   />
                 </div>
-              
               </motion.div>
             ))}
           </div>
@@ -105,8 +102,6 @@ export default function CertificatesSection() {
                   className="object-contain"
                 />
               </div>
-
-           
             </motion.div>
           </motion.div>
         )}

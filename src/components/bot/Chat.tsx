@@ -3,6 +3,7 @@
 //  Chat.tsx — Widget de reservas Clínica Ergodent
 //  Todo en un archivo: UI + estilos + lógica del bot
 //  Uso: <Chat /> en tu layout.tsx  |  kioko.es
+//  ✅ CORREGIDO: Parpadeo en PC + Zoom en móviles
 // ============================================================
 
 import { useState, useEffect, useRef, useCallback } from "react";
@@ -88,6 +89,7 @@ const IcChev = () => (
 
 // ─────────────────────────────────────────────────────────────
 //  ESTILOS (CSS-in-JS, todo en el mismo archivo)
+//  ✅ CORREGIDO: font-size del input ahora es 16px para evitar zoom en móviles
 // ─────────────────────────────────────────────────────────────
 const STYLES = `
   @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap');
@@ -227,12 +229,13 @@ const STYLES = `
   .erg-maps-btn:hover { background: #d1fae5; }
 
   /* ── Footer / input ── */
+  /* ✅ CORREGIDO: font-size ahora es 16px para evitar zoom en móviles */
   .erg-footer { background: #f3f3f3; border-top: 1px solid #e0e0e0; padding: 8px 10px; flex-shrink: 0; }
   .erg-input-hint { font-size: 11.5px; color: #0f766e; font-weight: 600; margin-bottom: 5px; padding-left: 3px; }
   .erg-input-row { display: flex; gap: 7px; align-items: flex-end; }
   .erg-input {
     flex: 1; border: none; border-radius: 20px; padding: 9px 13px;
-    font-size: 13.5px; background: white; outline: none; resize: none;
+    font-size: 16px; background: white; outline: none; resize: none;
     font-family: 'Nunito', sans-serif; color: #1a1a1a; line-height: 1.4;
     max-height: 72px; box-shadow: 0 1px 3px rgba(0,0,0,.08);
     transition: box-shadow .2s;
@@ -300,15 +303,15 @@ const STYLES = `
 
   @media (max-width: 880px) {
     .erg-window {
-      right: 20 !important;
-      bottom: 180px !important; /* subido 100px */
+      right: 20px !important;
+      bottom: 160px !important; /* subido 100px */
       width: 70vw !important;
-      max-height: calc(75vh - 120px) !important;
+      max-height: calc(78vh - 105px) !important;
       border-radius: 22px 22px 22px 22px !important;
       transform-origin: bottom center !important;
     }
-    .erg-fab   { bottom: 120px !important; right: 16px !important; }
-    .erg-hint  { bottom: 160px !important; right: 80px !important; } /* hint también subido */
+    .erg-fab   { bottom: 95px !important; right: 16px !important; }
+    .erg-hint  { bottom: 120px !important; right: 80px !important; } /* hint también subido */
   }
 `;
 
@@ -489,6 +492,7 @@ function handleText(
 
 // ─────────────────────────────────────────────────────────────
 //  COMPONENTE PRINCIPAL
+//  ✅ CORREGIDO: Control de estado isTyping para evitar parpadeo
 // ─────────────────────────────────────────────────────────────
 export default function Chat() {
   const [open, setOpen] = useState(false);
@@ -500,14 +504,17 @@ export default function Chat() {
   const [session, setSession] = useState<Session>(initialSession);
   const [loading, setLoading] = useState(false);
   const [started, setStarted] = useState(false);
+  const [isTyping, setIsTyping] = useState(false); // ✅ NUEVO: controlar si el usuario está escribiendo
 
   const endRef = useRef<HTMLDivElement>(null);
   const inpRef = useRef<HTMLTextAreaElement>(null);
 
-  // Scroll automático al último mensaje
+  // ✅ CORREGIDO: Scroll automático solo cuando no estamos escribiendo
   useEffect(() => {
-    endRef.current?.scrollIntoView({ behavior: "smooth" });
-  }, [msgs]);
+    if (!isTyping) {
+      endRef.current?.scrollIntoView({ behavior: "smooth" });
+    }
+  }, [msgs, isTyping]);
 
   // Hint flotante: typing → texto
   useEffect(() => {
@@ -641,6 +648,7 @@ export default function Chat() {
     if (!text || loading || session.state === "menu" || session.state === "faq")
       return;
     setInp("");
+    setIsTyping(false); // ✅ Ya no estamos escribiendo
     setMsgs((prev) => [...prev, { type: "user", text }]);
     const { messages, session: ns } = handleText(text, session);
     setSession(ns);
@@ -652,6 +660,21 @@ export default function Chat() {
       e.preventDefault();
       onSend();
     }
+  };
+
+  // ✅ NUEVO: Detectar cuando el usuario empieza/termina de escribir
+  const onInputChange = (e: React.ChangeEvent<HTMLTextAreaElement>) => {
+    setInp(e.target.value);
+    setIsTyping(true);
+  };
+
+  const onInputFocus = () => {
+    setIsTyping(true);
+  };
+
+  const onInputBlur = () => {
+    // Pequeño delay para que el scroll se ejecute después de terminar de escribir
+    setTimeout(() => setIsTyping(false), 100);
   };
 
   // Input activo solo en flujo de cita
@@ -697,7 +720,7 @@ export default function Chat() {
             />
           </div>
           <div style={{ flex: 1 }}>
-            <div className="erg-hname">{CONFIG.brand.name}</div>
+            <div className="erg-hname">{"ErgoBOT "}</div>
             <div className="erg-hstatus">
               <span className="erg-hstatus-dot" />
               {CONFIG.brand.status}
@@ -795,7 +818,9 @@ export default function Chat() {
               placeholder={placeholder}
               value={inp}
               disabled={!inputActive || loading}
-              onChange={(e) => setInp(e.target.value)}
+              onChange={onInputChange}
+              onFocus={onInputFocus}
+              onBlur={onInputBlur}
               onKeyDown={onKey}
             />
             <button

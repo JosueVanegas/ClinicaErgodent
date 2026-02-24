@@ -60,8 +60,6 @@ export default function Home() {
 
       <div className="h-full py-5 md:py-20">
         <AboutSection />
-        <StatsSection />
-        <CertificatesSection />
       </div>
 
       {/* EQUIPO – SEO */}
@@ -69,7 +67,7 @@ export default function Home() {
         <h2>Equipo de dentistas profesionales en Collado villalba - madrid</h2>
       </section>
       <Team />
-
+      <CertificatesSection />
       <EmergencyCTA />
 
       <Brands />

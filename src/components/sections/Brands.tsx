@@ -6,7 +6,7 @@ import { TbCreditCard, TbShieldCheck, TbCalendar } from "react-icons/tb";
 
 export default function Brands() {
   return (
-    <section className="py-20 px-4 bg-linear-to-b from-blue-50/30 to-white overflow-hidden">
+    <section className="py-20 px-4  overflow-hidden">
       <div className="max-w-7xl mx-auto">
         {/* Header Principal */}
         <motion.div
@@ -26,14 +26,14 @@ export default function Brands() {
           <div className="w-20 h-1 bg-primary rounded-full mx-auto mt-6" />
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        <div className="grid md:grid-cols-2 gap-2 max-w-7xl mx-auto px-6">
           {/* Card de Seguros */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="bg-white rounded-2xl p-8 "
+            className="bg-white rounded-2xl p-8"
           >
             <div className="flex items-center gap-3 mb-6">
               <div className="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center">
@@ -75,13 +75,7 @@ export default function Brands() {
           </motion.div>
 
           {/* Card de Financiación */}
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="bg-gradient-to-br from-primary to-primary rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-white"
-          >
+          <div className="bg-linear-to-br from-primary to-primary rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-white">
             <div className="flex items-center gap-3 mb-6">
               <div className="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center">
                 <TbCreditCard className="w-6 h-6 text-white" />
@@ -137,7 +131,7 @@ export default function Brands() {
                 Consulta condiciones y disponibilidad en clínica
               </p>
             </div>
-          </motion.div>
+          </div>
         </div>
 
         {/* Footer informativo */}

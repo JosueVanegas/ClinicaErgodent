@@ -18,11 +18,11 @@ export const CONFIG = {
   brand: {
     name: "Clínica Ergodent",
     avatar: "ER",
-    status: "En línea · Clínica Dental Ergodent",
+    status: "En línea · Clínica Ergodent",
   },
 
   // ── Hint flotante (aparece a los 2s) ────────────────────
-  hintText: "¿Necesitas mi ayuda? :)",
+  hintText: "¿Necesitas mi ayuda? 👋",
 
   // ── Menú principal ────────────────────────────────────────
   mainMenu: [

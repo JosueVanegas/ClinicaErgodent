@@ -310,7 +310,7 @@ const STYLES = `
       border-radius: 22px 22px 22px 22px !important;
       transform-origin: bottom center !important;
     }
-    .erg-fab   { bottom: 95px !important; right: 16px !important; }
+    .erg-fab   { bottom: 95 px !important; right: 16px !important; }
     .erg-hint  { bottom: 120px !important; right: 80px !important; } /* hint también subido */
   }
 `;

@@ -37,7 +37,7 @@ export default function Cita() {
 
   const [form, setForm] = useState({
     name: "",
-    phone: "",
+    email: "",
     date: "",
     time: "",
     message: "",
@@ -54,13 +54,13 @@ export default function Cita() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
 
-    if (!form.name || !form.phone || !form.date || !form.time) return;
+    if (!form.name || !form.email || !form.date || !form.time) return;
 
     const text = `
 🦷 *Solicitud de cita – Clínica Ergodent*
 
 👤 Nombre: ${form.name}
-📞 Teléfono: ${form.phone}
+📞 Teléfono: ${form.email}
 
 📅 Fecha deseada: ${form.date}
 ⏰ Hora aproximada: ${form.time}
@@ -153,9 +153,9 @@ ${form.message || "—"}
 
             <input
               type="tel"
-              name="phone"
-              placeholder="Teléfono"
-              value={form.phone}
+              name="email"
+              placeholder="Correo electrónico"
+              value={form.email}
               onChange={handleChange}
               className="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-primary"
               required

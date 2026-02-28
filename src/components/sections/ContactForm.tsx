@@ -152,7 +152,7 @@ ${form.message || "—"}
             />
 
             <input
-              type="tel"
+              type="email"
               name="email"
               placeholder="Correo electrónico"
               value={form.email}

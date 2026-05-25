@@ -44,8 +44,8 @@ export default function Navbar() {
       {/* DESKTOP NAVBAR */}
       <motion.nav
         className="flex w-full px-8 py-4 z-50  bg-white items-center justify-between"
-        initial={{ opacity: 0, y: -20 }}
-        animate={{ opacity: 1, y: 0 }}
+        initial={{ y: -10 }}
+        animate={{ y: 0 }}
         transition={{ duration: 0.2 }}
       >
         {/* Logo */}

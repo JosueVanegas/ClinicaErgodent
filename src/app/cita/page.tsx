@@ -1,13 +1,13 @@
 import Team from "@/components/sections/Team";
 import EmergencyCTA from "@/components/sections/EmergencyCTA";
 import ContactHero from "@/components/sections/ContactHero";
-import ContactForm from "@/components/sections/ContactForm";
+import DoctoraliaBooking from "@/components/sections/DoctoraliaBooking";
 
 /* SEO METADATA */
 export const metadata = {
   title: "Pedir Cita en Clínica Dental en Collado Villalba | Ergodont",
   description:
-    "Solicita tu cita en nuestra clínica dental en Collado Villalba. Implantes dentales, ortodoncia y estética dental con atención profesional y personalizada.",
+    "Pide cita online en Clínica Ergodent a través de Doctoralia. Elige tu horario al instante. Implantes, ortodoncia y estética dental en Collado Villalba.",
 };
 
 const CitaPage = () => {
@@ -48,7 +48,7 @@ const CitaPage = () => {
       </section>
 
       {/* CONTENIDO VISUAL */}
-      <ContactForm />
+      <DoctoraliaBooking />
       <Team />
       <EmergencyCTA />
       <ContactHero />

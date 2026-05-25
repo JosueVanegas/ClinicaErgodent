@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import { CONFIG } from "./ChatConfig";
 
-type MsgType = "bot" | "user" | "buttons" | "whatsapp" | "maps" | "loading";
+type MsgType = "bot" | "user" | "buttons" | "whatsapp" | "maps" | "doctoralia" | "loading";
 
 interface Btn {
   id: string;
@@ -201,6 +201,19 @@ const STYLES = `
   }
   .erg-wa-btn:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(37,211,102,.5); }
 
+  /* ── Doctoralia ── */
+  .erg-doctoralia-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: linear-gradient(135deg, #0f766e, #064e45);
+    color: white; text-decoration: none;
+    padding: 10px 18px; border-radius: 24px;
+    font-size: 13.5px; font-weight: 700;
+    box-shadow: 0 4px 14px rgba(15,118,110,.35);
+    transition: transform .2s, box-shadow .2s;
+    margin-bottom: 8px;
+  }
+  .erg-doctoralia-btn:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(15,118,110,.5); }
+
   /* ── Maps ── */
   .erg-maps-btn {
     display: inline-flex; align-items: center; gap: 6px;
@@ -345,8 +358,46 @@ function handleButton(
     return { messages: msgs, session: s };
   }
 
-  // ── Iniciar cita ─────────────────────────────────────────
+  // ── Pedir cita: mostrar opciones ─────────────────────────
   if (id === "cita") {
+    s.state = "faq";
+    msgs.push({
+      type: "bot",
+      text: "¿Cómo prefieres pedir tu cita?",
+    });
+    msgs.push({
+      type: "buttons",
+      buttons: [
+        { id: "cita_doctoralia", label: "🗓️ Reservar en Doctoralia" },
+        { id: "cita_whatsapp", label: "💬 Solicitar por WhatsApp" },
+        { id: "menu", label: "↩ Menú principal" },
+      ],
+      used: false,
+    });
+    return { messages: msgs, session: s };
+  }
+
+  // ── Reservar en Doctoralia ───────────────────────────────
+  if (id === "cita_doctoralia") {
+    msgs.push({
+      type: "doctoralia",
+      url: CONFIG.doctoraliaUrl,
+      btnLabel: "Abrir agenda en Doctoralia",
+    });
+    msgs.push({
+      type: "bot",
+      text: "Te abrimos la agenda de la clínica. Elige el día y hora que mejor te venga 🗓️",
+    });
+    msgs.push({
+      type: "buttons",
+      buttons: [{ id: "menu", label: "↩ Menú principal" }],
+      used: false,
+    });
+    return { messages: msgs, session: s };
+  }
+
+  // ── Iniciar cita por WhatsApp ────────────────────────────
+  if (id === "cita_whatsapp") {
     s.state = "booking";
     s.bookingStep = 0;
     s.bookingData = {};
@@ -781,6 +832,19 @@ export default function Chat() {
                   >
                     <IcMap />
                     {m.btnLabel}
+                  </a>
+                </div>
+              );
+            if (m.type === "doctoralia")
+              return (
+                <div key={i}>
+                  <a
+                    href={m.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="erg-doctoralia-btn"
+                  >
+                    🗓️ {m.btnLabel}
                   </a>
                 </div>
               );

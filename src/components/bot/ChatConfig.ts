@@ -8,6 +8,10 @@ export const CONFIG = {
   // ── WhatsApp ─────────────────────────────────────────────
   whatsappNumber: "34638662485",
 
+  // ── Doctoralia ───────────────────────────────────────────
+  doctoraliaUrl:
+    "https://www.doctoralia.es/clinicas/clinica-ergodent?prevent-patient-app-banner=true&rwg_token=AFd1xnF5QmDgz7c2sEdBEjl2XidUXWEdqyKRHD75Vb3SpQjTqM1y5mxxqjYk4GdbZKhlPxQzuZex57MoVyo3Ev4nBjRuPtG7mA%3D%3D#highlight-calendar",
+
   // ── Datos de contacto ────────────────────────────────────
   phone: "+34 638 66 24 85",
   email: "clinicaergodent@gmail.com",

@@ -38,10 +38,12 @@ export default function CallToAction() {
           </p>
 
           <Link
-            href="/contact"
+            href="https://www.doctoralia.es/clinicas/clinica-ergodent?prevent-patient-app-banner=true&rwg_token=AFd1xnF5QmDgz7c2sEdBEjl2XidUXWEdqyKRHD75Vb3SpQjTqM1y5mxxqjYk4GdbZKhlPxQzuZex57MoVyo3Ev4nBjRuPtG7mA%3D%3D#highlight-calendar"
+            target="_blank"
+            rel="noopener noreferrer"
             className="mt-8 inline-flex items-center justify-center px-12 py-3 rounded-full bg-white text-primary font-medium text-sm hover:scale-105 active:scale-95 transition-all shadow-lg"
           >
-            Contactar ahora
+            Pedir cita en Doctoralia
           </Link>
         </div>
       </motion.div>

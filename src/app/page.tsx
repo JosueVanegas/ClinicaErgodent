@@ -11,7 +11,7 @@ import Team from "@/components/sections/Team";
 import Promos from "@/components/sections/Promos";
 import EmergencyCTA from "@/components/sections/EmergencyCTA";
 import ContactHero from "@/components/sections/ContactHero";
-import ContactForm from "@/components/sections/ContactForm";
+import DoctoraliaBooking from "@/components/sections/DoctoraliaBooking";
 
 /* SEO METADATA */
 export const metadata = {
@@ -78,7 +78,7 @@ export default function Home() {
           Pide cita en nuestra clínica dental en Collado villalba - madrid
         </h2>
       </section>
-      <ContactForm />
+      <DoctoraliaBooking />
       <ContactHero />
 
       <TestimonialsSection />

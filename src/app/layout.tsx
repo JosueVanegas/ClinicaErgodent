@@ -3,13 +3,13 @@ import "./globals.css";
 import Navbar from "@/components/global/Navbar";
 import Footer from "@/components/global/Footer";
 import CookieBanner from "@/components/global/CookieBanner";
-import { Inter } from "next/font/google";
+import { Plus_Jakarta_Sans } from "next/font/google";
 import Chat from "@/components/bot/Chat";
 
-const inter = Inter({
+const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-inter",
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-sans",
 });
 export const metadata: Metadata = {
   metadataBase: new URL("https://clinicaergodent.es"),
@@ -139,7 +139,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={`${inter.variable} antialiased`}>
+      <body className={`${plusJakartaSans.variable} antialiased`}>
         <Navbar />
         <div className="pt-20">{children}</div>
         <script

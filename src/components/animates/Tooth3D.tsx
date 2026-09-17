@@ -1,39 +1,19 @@
 "use client";
 
-import { Canvas, useFrame } from "@react-three/fiber";
-import { Suspense, useRef } from "react";
-import { Environment, Preload, useGLTF } from "@react-three/drei";
-import * as THREE from "three";
+import dynamic from "next/dynamic";
 
-useGLTF.preload("/models/tooth.glb");
-
-const ToothMesh = () => {
-  const gltf = useGLTF("/models/tooth.glb");
-  const ref = useRef<THREE.Group | null>(null);
-
-  useFrame((_, delta) => {
-    if (ref.current) ref.current.rotation.y += delta * 0.5;
-  });
-
-  return <primitive ref={ref} object={gltf.scene} />;
-};
-
-const ToothModel = () => {
-  return (
-    <div style={{ width: "100%", height: "450px" }}>
-      <Canvas camera={{ position: [0, 4, 6], fov: 40 }}>
-        <ambientLight intensity={0.6} />
-        <directionalLight position={[2, 4, 3]} intensity={1.2} castShadow />
-        <directionalLight position={[-3, 2, -2]} intensity={0.5} />
-
-        <Suspense fallback={null}>
-          <ToothMesh />
-          <Environment preset="studio" background={false} />
-          <Preload all />
-        </Suspense>
-      </Canvas>
+const ToothCanvas = dynamic(() => import("./ToothCanvas"), {
+  ssr: false,
+  loading: () => (
+    <div
+      style={{ width: "100%", height: "450px" }}
+      className="flex items-center justify-center"
+    >
+      <div className="w-28 h-28 rounded-full bg-primary/10 animate-pulse" />
     </div>
-  );
-};
+  ),
+});
+
+const ToothModel = () => <ToothCanvas />;
 
 export default ToothModel;
